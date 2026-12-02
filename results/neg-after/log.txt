@@ -1,0 +1,33 @@
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/1648041143_1647951357decyzja-ministrasportu-pzn.pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/16_komisja_ds._regulacji_wynagrodzeń.pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/2020_03_21-22prowadzenie_postepowania_odwolawczego.pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/2025-OJS107-00364525-pl-ts-1.pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/2025-OJS107-00364525-pl-ts.pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/2025_BZP 00143067_01.pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/2025_S 112-383751.pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/2025_S 188-641009.pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/Broszura_JPK_FA(2).pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/Decyzja-Ministra-Sportu-i-Turystyki1.pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Klasa odwolanie wykluczona słowem z exclude_hints
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/KIO_KIO 2617-21.pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/negatywne/Minister-Sprawiedliwosci-pismo-RDSSP-z-11.03.2024-r..pdf
+INFO eval 1/1

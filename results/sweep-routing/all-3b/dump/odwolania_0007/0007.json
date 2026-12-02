@@ -1,0 +1,172 @@
+{
+  "source": "0007.pdf",
+  "class": "odwolanie",
+  "error": null,
+  "ocr_used": true,
+  "prediction": {
+    "OdwolanieKIO": {
+      "data": "2026-03-19",
+      "czynnosc_dzien": null,
+      "czynnosc_powod_id": null,
+      "czynnosc_opis": null,
+      "miejscowosc": "Gdynia"
+    },
+    "Odwolujacy": [
+      {
+        "krs": "9998767758",
+        "nazwa": "Tervana Systemy Informatyczne sp. k.",
+        "nip": "9993437059",
+        "regon": "999211631",
+        "przez-pelnomocnika": 0,
+        "pelnomocnik": {
+          "imie_nazwisko": "Dorota Kubiak",
+          "nazwa": null,
+          "mail": null
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": null,
+        "nazwa": "Muzeum Regionalne w Olszanowie",
+        "nip": "9997788146",
+        "regon": "999568882",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": null,
+      "numer_postepowania": "ZP.271.59.2026",
+      "numer_ted": null,
+      "tytul": "Usługa ochrony fizycznej osób i mienia w obiektach Zamawiającego"
+    }
+  },
+  "reference": {
+    "OdwolanieKIO": {
+      "data": "2026-03-19",
+      "czynnosc_dzien": "2026-03-14",
+      "czynnosc_powod_id": 12,
+      "czynnosc_opis": "Projektowane postanowienia umowy",
+      "miejscowosc": "Gdynia"
+    },
+    "Odwolujacy": [
+      {
+        "krs": "9998767758",
+        "nazwa": "Tervana Systemy Informatyczne sp. k.",
+        "nip": "9993437059",
+        "regon": "999211631",
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Dorota Kubiak",
+          "nazwa": "Kancelaria Radcy Prawnego Dorota Kubiak",
+          "mail": "d.kubiak@kubiak-kancelaria.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": null,
+        "nazwa": "Muzeum Regionalne w Olszanowie",
+        "nip": "9997788146",
+        "regon": "999568882",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": null,
+      "numer_postepowania": "ZP.271.59.2026",
+      "numer_ted": "706707-2026",
+      "tytul": "Usługa ochrony fizycznej osób i mienia w obiektach Zamawiającego"
+    }
+  },
+  "diffs": [
+    {
+      "field": "OdwolanieKIO.czynnosc_dzien",
+      "predicted": null,
+      "expected": "2026-03-14",
+      "status": "missing"
+    },
+    {
+      "field": "OdwolanieKIO.czynnosc_opis",
+      "predicted": null,
+      "expected": "projektowane postanowienia umowy",
+      "status": "missing"
+    },
+    {
+      "field": "OdwolanieKIO.czynnosc_powod_id",
+      "predicted": null,
+      "expected": 12.0,
+      "status": "missing"
+    },
+    {
+      "field": "Odwolujacy[krs=9998767758].pelnomocnik.mail",
+      "predicted": null,
+      "expected": "d.kubiak@kubiak-kancelaria.example",
+      "status": "missing"
+    },
+    {
+      "field": "Odwolujacy[krs=9998767758].pelnomocnik.nazwa",
+      "predicted": null,
+      "expected": "kancelaria radcy prawnego dorota kubiak",
+      "status": "missing"
+    },
+    {
+      "field": "Odwolujacy[krs=9998767758].przez-pelnomocnika",
+      "predicted": 0.0,
+      "expected": 1.0,
+      "status": "wrong"
+    },
+    {
+      "field": "ZamowieniePubliczne.numer_ted",
+      "predicted": null,
+      "expected": "706707-2026",
+      "status": "missing"
+    }
+  ],
+  "trace": {
+    "source": "0007.pdf",
+    "class": "odwolanie",
+    "ocr_used": true,
+    "quotes": {
+      "OdwolanieKIO.data": "Gdynia, 19.03.2026 r.",
+      "OdwolanieKIO.czynnosc_dzien": null,
+      "OdwolanieKIO.czynnosc_powod_id": null,
+      "OdwolanieKIO.miejscowosc": "Kancelaria Radcy Prawnego Dorota Kubiak\nKancelaria Radcy Prawnego Dorota Kubiak | ul. Leśna 106A, 15-715 Białystok\nGdynia, 19.03.2026 r.",
+      "Odwolujacy[0].krs": "KRS: 9998767758",
+      "Odwolujacy[0].nazwa": "Tervana Systemy Informatyczne sp. k. (Lider Konsorcjum)",
+      "Odwolujacy[0].nip": "NIP: 9993437059",
+      "Odwolujacy[0].regon": "REGON: 999211631",
+      "Odwolujacy[0].przez-pelnomocnika": null,
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": "radca prawny Dorota Kubiak",
+      "Odwolujacy[0].pelnomocnik.nazwa": null,
+      "Odwolujacy[0].pelnomocnik.mail": null,
+      "Zamawiajacy[0].krs": null,
+      "Zamawiajacy[0].nazwa": "Muzeum Regionalne w Olszanowie",
+      "Zamawiajacy[0].nip": "NIP: 9997788146",
+      "Zamawiajacy[0].regon": "REGON: 999568882",
+      "Zamawiajacy[0].prowadzacy_postepowanie": null,
+      "ZamowieniePubliczne.numer_bzp": null,
+      "ZamowieniePubliczne.numer_postepowania": "nr referencyjny: ZP.271.59.2026",
+      "ZamowieniePubliczne.numer_ted": null,
+      "ZamowieniePubliczne.tytul": "Usługa ochrony fizycznej osób i mienia w obiektach Zamawiającego"
+    },
+    "citation_ok": {
+      "OdwolanieKIO.data": true,
+      "OdwolanieKIO.miejscowosc": true,
+      "Odwolujacy[0].krs": true,
+      "Odwolujacy[0].nazwa": true,
+      "Odwolujacy[0].nip": true,
+      "Odwolujacy[0].regon": true,
+      "Odwolujacy[0].przez-pelnomocnika": false,
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": true,
+      "Zamawiajacy[0].nazwa": true,
+      "Zamawiajacy[0].nip": true,
+      "Zamawiajacy[0].regon": true,
+      "ZamowieniePubliczne.numer_postepowania": true,
+      "ZamowieniePubliczne.tytul": true
+    },
+    "nulled": [],
+    "retries": 1,
+    "truncated": false
+  }
+}

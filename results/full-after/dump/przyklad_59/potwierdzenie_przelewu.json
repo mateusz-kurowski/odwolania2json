@@ -1,0 +1,54 @@
+{
+  "source": "potwierdzenie_przelewu.pdf",
+  "class": "przelew",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-06-04",
+      "kwota": 34.0,
+      "na_rachunek": "79178212353055434671550278",
+      "numer_transakcji": "CEN2606076928397",
+      "tytul": "opłata skarbowa od pełnomocnictwa dla Damian Sobczak i Henryk Ostrowski w postępowaniu przed KIO w przetargu SZP/PN/66/26 CEN2606076928397",
+      "z_rachunku": "80868172124330984510280157"
+    }
+  },
+  "reference": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-06-04",
+      "kwota": 34.0,
+      "na_rachunek": "79178212353055434671550278",
+      "numer_transakcji": "CEN2606076928397",
+      "tytul": "opłata skarbowa od pełnomocnictwa dla Damian Sobczak i Henryk Ostrowski w postępowaniu przed KIO w przetargu SZP/PN/66/26 CEN2606076928397",
+      "z_rachunku": "80868172124330984510280157"
+    }
+  },
+  "diffs": [],
+  "trace": {
+    "source": "potwierdzenie_przelewu.pdf",
+    "class": "przelew",
+    "ocr_used": false,
+    "quotes": {
+      "przelew_bankowy.data_operacji": "Data operacji 04.06.2026",
+      "przelew_bankowy.kwota": "Kwota 34,00 PLN",
+      "przelew_bankowy.na_rachunek": "Rachunek odbiorcy PL79178212353055434671550278",
+      "przelew_bankowy.numer_transakcji": "Numer referencyjny CEN2606076928397",
+      "przelew_bankowy.tytul": "Tytuł przelewu opłata skarbowa od pełnomocnictwa dla Damian Sobczak i Henryk Ostrowski w postępowaniu przed KIO w przetargu SZP/PN/66/26 CEN2606076928397",
+      "przelew_bankowy.z_rachunku": "Rachunek zleceniodawcy PL80868172124330984510280157"
+    },
+    "citation_ok": {
+      "przelew_bankowy.data_operacji": true,
+      "przelew_bankowy.kwota": true,
+      "przelew_bankowy.na_rachunek": true,
+      "przelew_bankowy.numer_transakcji": true,
+      "przelew_bankowy.tytul": true,
+      "przelew_bankowy.z_rachunku": true
+    },
+    "nulled": [],
+    "warnings": [],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 5.45,
+    "read_seconds": 0.01
+  }
+}

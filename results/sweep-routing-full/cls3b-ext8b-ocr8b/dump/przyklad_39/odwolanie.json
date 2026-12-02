@@ -1,0 +1,140 @@
+{
+  "source": "odwolanie.pdf",
+  "class": "odwolanie",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "OdwolanieKIO": {
+      "data": "2026-01-07",
+      "czynnosc_dzien": "2025-12-26",
+      "czynnosc_powod_id": 3,
+      "czynnosc_opis": "Decyzja o wykluczeniu wykonawcy",
+      "miejscowosc": "Wrocław"
+    },
+    "Odwolujacy": [
+      {
+        "krs": "9994387983",
+        "nazwa": "Xenonix Technologie S.A.",
+        "nip": "9995704079",
+        "regon": "999094645",
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Aleksandra Bartoszewicz",
+          "nazwa": "Kancelaria Radców Prawnych Spółka z ograniczoną odpowiedzialnością",
+          "mail": "biuro@biuro.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": "9998630653",
+        "nazwa": "Corvella Systemy sp. z o.o.",
+        "nip": "9999959400",
+        "regon": "999596559",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": "2026/BZP00999369",
+      "numer_postepowania": "ZS.550.2026",
+      "numer_ted": null,
+      "tytul": "Świadczenie usług sprzątania pomieszczeń biurowych"
+    }
+  },
+  "reference": {
+    "OdwolanieKIO": {
+      "data": "2026-01-07",
+      "czynnosc_dzien": "2025-12-26",
+      "czynnosc_powod_id": 3,
+      "czynnosc_opis": "Decyzja o wykluczeniu wykonawcy",
+      "miejscowosc": "Wrocław"
+    },
+    "Odwolujacy": [
+      {
+        "krs": "9994387983",
+        "nazwa": "Xenonix Technologie S.A.",
+        "nip": "9995704079",
+        "regon": "999094645",
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Aleksandra Bartoszewicz",
+          "nazwa": "Kancelaria Radców Prawnych Spółka z ograniczoną odpowiedzialnością",
+          "mail": "biuro@biuro.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": "9998630653",
+        "nazwa": "Corvella Systemy sp. z o.o.",
+        "nip": "9999959400",
+        "regon": "999596559",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": "2026/BZP00999369",
+      "numer_postepowania": "ZS.550.2026",
+      "numer_ted": null,
+      "tytul": "Świadczenie usług sprzątania pomieszczeń biurowych"
+    }
+  },
+  "diffs": [],
+  "trace": {
+    "source": "odwolanie.pdf",
+    "class": "odwolanie",
+    "ocr_used": false,
+    "quotes": {
+      "OdwolanieKIO.data": "Wrocław, dnia 7 stycznia 2026 roku",
+      "OdwolanieKIO.czynnosc_dzien": "Zamawiający w dniu 26 grudnia 2025 roku poinformował o wykluczeniu z postępowania podmiotu działającego wspólnie z Odwołującym.",
+      "OdwolanieKIO.czynnosc_powod_id": "Zamawiający w dniu 26 grudnia 2025 roku poinformował o wykluczeniu z postępowania",
+      "OdwolanieKIO.miejscowosc": "Wrocław, dnia 7 stycznia 2026 roku",
+      "Odwolujacy[0].krs": "KRS: 9994387983",
+      "Odwolujacy[0].nazwa": "Odwołujący: Xenonix Technologie S.A.",
+      "Odwolujacy[0].nip": "NIP: 9995704079",
+      "Odwolujacy[0].regon": "REGON: 999094645",
+      "Odwolujacy[0].przez-pelnomocnika": "reprezentowana przez: adw. Aleksandra Bartoszewicz, adw. Halina Różański",
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": "adw. Aleksandra Bartoszewicz",
+      "Odwolujacy[0].pelnomocnik.nazwa": "adres do korespondencji: Kancelaria Radców Prawnych Spółka z ograniczoną odpowiedzialnością, ul. Klonowa 48, 35-873 Rzeszów",
+      "Odwolujacy[0].pelnomocnik.mail": "biuro@biuro.example",
+      "Zamawiajacy[0].krs": "KRS: 9998630653",
+      "Zamawiajacy[0].nazwa": "Zamawiający: Corvella Systemy sp. z o.o.",
+      "Zamawiajacy[0].nip": "NIP: 9999959400",
+      "Zamawiajacy[0].regon": "REGON: 999596559",
+      "Zamawiajacy[0].prowadzacy_postepowanie": null,
+      "ZamowieniePubliczne.numer_bzp": "numer ogłoszenia o zamówieniu w BZP: 2026/BZP00999369",
+      "ZamowieniePubliczne.numer_postepowania": "nr referencyjny sprawy: ZS.550.2026",
+      "ZamowieniePubliczne.numer_ted": null,
+      "ZamowieniePubliczne.tytul": "postępowania o udzielenie zamówienia w trybie przetargu ograniczonego pn. \"Świadczenie usług sprzątania pomieszczeń biurowych\""
+    },
+    "citation_ok": {
+      "OdwolanieKIO.data": true,
+      "OdwolanieKIO.czynnosc_dzien": true,
+      "OdwolanieKIO.czynnosc_powod_id": true,
+      "OdwolanieKIO.miejscowosc": true,
+      "Odwolujacy[0].krs": true,
+      "Odwolujacy[0].nazwa": true,
+      "Odwolujacy[0].nip": true,
+      "Odwolujacy[0].regon": true,
+      "Odwolujacy[0].przez-pelnomocnika": true,
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": true,
+      "Odwolujacy[0].pelnomocnik.nazwa": true,
+      "Odwolujacy[0].pelnomocnik.mail": true,
+      "Zamawiajacy[0].krs": true,
+      "Zamawiajacy[0].nazwa": true,
+      "Zamawiajacy[0].nip": true,
+      "Zamawiajacy[0].regon": true,
+      "ZamowieniePubliczne.numer_bzp": true,
+      "ZamowieniePubliczne.numer_postepowania": true,
+      "ZamowieniePubliczne.tytul": true
+    },
+    "nulled": [],
+    "warnings": [
+      "Zamawiajacy[0].nip: niepoprawna suma kontrolna"
+    ],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 7.64,
+    "read_seconds": 0.02
+  }
+}

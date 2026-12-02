@@ -1,0 +1,168 @@
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO eval 1/30
+INFO eval 2/30
+INFO eval 3/30
+INFO eval 4/30
+INFO eval 5/30
+INFO eval 6/30
+INFO eval 7/30
+INFO eval 8/30
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO Dokument nieznany (poza klasami), zapisuję pusty JSON: data/dane/skany/potwierdzenia/0002/0002.pdf
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+WARNING Brak czytelnego tekstu w data/dane/skany/potwierdzenia/0007/0007.pdf (także po OCR)
+WARNING Pominięto data/dane/skany/potwierdzenia/0007/0007.pdf: brak czytelnego tekstu
+WARNING data/dane/skany/potwierdzenia/0007/0007.pdf: brak czytelnego tekstu w PDF
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO eval 9/30
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://litellm.mkurowski.dev/chat/completions "HTTP/1.1 200 OK"
+INFO eval 10/30
+INFO eval 11/30
+INFO eval 12/30
+INFO eval 13/30
+INFO eval 14/30
+INFO eval 15/30
+INFO eval 16/30
+INFO eval 17/30
+INFO eval 18/30
+INFO eval 19/30
+INFO eval 20/30
+INFO eval 21/30
+INFO eval 22/30
+INFO eval 23/30
+INFO eval 24/30
+INFO eval 25/30
+INFO eval 26/30
+INFO eval 27/30
+INFO eval 28/30
+INFO eval 29/30
+INFO eval 30/30

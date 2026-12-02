@@ -1,0 +1,118 @@
+{
+  "source": "KIO_KIO 2617-21.pdf",
+  "class": "odwolanie",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "OdwolanieKIO": {
+      "data": null,
+      "czynnosc_dzien": null,
+      "czynnosc_powod_id": null,
+      "czynnosc_opis": null,
+      "miejscowosc": null
+    },
+    "Odwolujacy": [
+      {
+        "krs": null,
+        "nazwa": "TAMEX OBIEKTY SPORTOWE S.A.",
+        "nip": null,
+        "regon": null,
+        "przez-pelnomocnika": 0,
+        "pelnomocnik": {
+          "imie_nazwisko": null,
+          "nazwa": null,
+          "mail": null
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": null,
+        "nazwa": "Gmina Cieszyn",
+        "nip": null,
+        "regon": null,
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": "2021/BZP00093898",
+      "numer_postepowania": null,
+      "numer_ted": null,
+      "tytul": "Wykonanie modernizacji stadionu miejskiego przy al. Łyska w Cieszynie"
+    }
+  },
+  "reference": null,
+  "diffs": [
+    {
+      "field": "Odwolujacy[+0].nazwa",
+      "predicted": "tamex obiekty sportowe s.a.",
+      "expected": null,
+      "status": "extra"
+    },
+    {
+      "field": "Odwolujacy[+0].przez-pelnomocnika",
+      "predicted": 0.0,
+      "expected": null,
+      "status": "extra"
+    },
+    {
+      "field": "Zamawiajacy[+0].nazwa",
+      "predicted": "gmina cieszyn",
+      "expected": null,
+      "status": "extra"
+    },
+    {
+      "field": "ZamowieniePubliczne.numer_bzp",
+      "predicted": "2021/bzp00093898",
+      "expected": null,
+      "status": "extra"
+    },
+    {
+      "field": "ZamowieniePubliczne.tytul",
+      "predicted": "wykonanie modernizacji stadionu miejskiego przy al. łyska w cieszynie",
+      "expected": null,
+      "status": "extra"
+    }
+  ],
+  "trace": {
+    "source": "KIO_KIO 2617-21.pdf",
+    "class": "odwolanie",
+    "ocr_used": false,
+    "quotes": {
+      "OdwolanieKIO.data": null,
+      "OdwolanieKIO.czynnosc_dzien": null,
+      "OdwolanieKIO.czynnosc_powod_id": null,
+      "OdwolanieKIO.miejscowosc": null,
+      "Odwolujacy[0].krs": null,
+      "Odwolujacy[0].nazwa": "TAMEX OBIEKTY SPORTOWE S.A. z siedzibą w Warszawie",
+      "Odwolujacy[0].nip": null,
+      "Odwolujacy[0].regon": null,
+      "Odwolujacy[0].przez-pelnomocnika": null,
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": null,
+      "Odwolujacy[0].pelnomocnik.nazwa": null,
+      "Odwolujacy[0].pelnomocnik.mail": null,
+      "Zamawiajacy[0].krs": null,
+      "Zamawiajacy[0].nazwa": "Gmina Cieszyn z siedzibą w Cieszynie",
+      "Zamawiajacy[0].nip": null,
+      "Zamawiajacy[0].regon": null,
+      "Zamawiajacy[0].prowadzacy_postepowanie": null,
+      "ZamowieniePubliczne.numer_bzp": "Ogłoszenie o zamówieniu zostało opublikowane w Biuletynie Zamówień Publicznych z dnia 24 czerwca 2021 r. pod numerem 2021/BZP 00093898.",
+      "ZamowieniePubliczne.numer_postepowania": null,
+      "ZamowieniePubliczne.numer_ted": null,
+      "ZamowieniePubliczne.tytul": "postępowanie o udzielenie zamówienia publicznego pn. \"Wykonanie modernizacji stadionu miejskiego przy al. Łyska w Cieszynie\""
+    },
+    "citation_ok": {
+      "Odwolujacy[0].nazwa": true,
+      "Odwolujacy[0].przez-pelnomocnika": false,
+      "Zamawiajacy[0].nazwa": true,
+      "ZamowieniePubliczne.numer_bzp": true,
+      "ZamowieniePubliczne.tytul": true
+    },
+    "nulled": [],
+    "warnings": [],
+    "retries": 1,
+    "truncated": false,
+    "seconds": 12.29,
+    "read_seconds": 0.67
+  }
+}

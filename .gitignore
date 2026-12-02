@@ -17,3 +17,9 @@ results/*
 !results/sweep-przyklad/
 storage/
 !results/sweep-big-test/
+!results/sweep-routing/
+!results/sweep-routing-full/
+!results/full-after/
+!results/scans-after/
+!results/neg/
+!results/neg-after/

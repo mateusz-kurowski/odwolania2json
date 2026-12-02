@@ -1,0 +1,64 @@
+{
+  "source": "potwierdzenie_przelewu.pdf",
+  "class": "przelew",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-07-25",
+      "kwota": 200.0,
+      "na_rachunek": "04079856982163338024690274",
+      "numer_transakcji": "CEN2608088444523",
+      "tytul": "opłata skarbowa od pełnomocnictwa dla Ewa Chalupowicz w postępowaniu przed KIO w przetargu ZS.377.2026 CEN2608088444523",
+      "z_rachunku": null
+    }
+  },
+  "reference": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-07-25",
+      "kwota": 200.0,
+      "na_rachunek": "04079856982163338024690274",
+      "numer_transakcji": "CEN2608088444523",
+      "tytul": "opłata skarbowa od pełnomocnictwa dla Ewa Chalupowicz w postępowaniu przed KIO w przetargu ZS.377.2026 CEN2608088444523",
+      "z_rachunku": "78686803479783141916212008"
+    }
+  },
+  "diffs": [
+    {
+      "field": "przelew_bankowy.z_rachunku",
+      "predicted": null,
+      "expected": "78686803479783141916212008",
+      "status": "missing"
+    }
+  ],
+  "trace": {
+    "source": "potwierdzenie_przelewu.pdf",
+    "class": "przelew",
+    "ocr_used": false,
+    "quotes": {
+      "przelew_bankowy.data_operacji": "Data realizacji 25.07.2026",
+      "przelew_bankowy.kwota": "Kwota operacji 200,00 zł",
+      "przelew_bankowy.na_rachunek": "Rachunek beneficjenta PL04079856982163338024690274",
+      "przelew_bankowy.numer_transakcji": "Nr ref. CEN2608088444523",
+      "przelew_bankowy.tytul": "Tytuł opłata skarbowa od pełnomocnictwa dla Ewa Chalupowicz w postępowaniu przed KIO w przetargu ZS.377.2026 CEN2608088444523",
+      "przelew_bankowy.z_rachunku": "Rachunek obciążany PL78686803479783141916212008"
+    },
+    "citation_ok": {
+      "przelew_bankowy.data_operacji": true,
+      "przelew_bankowy.kwota": true,
+      "przelew_bankowy.na_rachunek": true,
+      "przelew_bankowy.numer_transakcji": true,
+      "przelew_bankowy.tytul": true
+    },
+    "nulled": [
+      "przelew_bankowy.z_rachunku"
+    ],
+    "warnings": [
+      "przelew_bankowy.na_rachunek: niepoprawna suma kontrolna"
+    ],
+    "retries": 1,
+    "truncated": false,
+    "seconds": 12.12,
+    "read_seconds": 0.01
+  }
+}

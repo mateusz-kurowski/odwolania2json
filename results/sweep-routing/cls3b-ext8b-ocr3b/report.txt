@@ -1,0 +1,46 @@
+pole                                             TP    FP    FN      P      R     F1
+OdwolanieKIO.czynnosc_dzien                      10     0     0  1.000  1.000  1.000
+OdwolanieKIO.czynnosc_opis                        9     1     1  0.900  0.900  0.900
+OdwolanieKIO.czynnosc_powod_id                    9     1     1  0.900  0.900  0.900
+OdwolanieKIO.data                                10     0     0  1.000  1.000  1.000
+OdwolanieKIO.miejscowosc                         10     0     0  1.000  1.000  1.000
+Odwolujacy[].krs                                  8     0     0  1.000  1.000  1.000
+Odwolujacy[].nazwa                               10     0     0  1.000  1.000  1.000
+Odwolujacy[].nip                                 10     0     0  1.000  1.000  1.000
+Odwolujacy[].pelnomocnik.imie_nazwisko            9     0     0  1.000  1.000  1.000
+Odwolujacy[].pelnomocnik.mail                     7     2     2  0.778  0.778  0.778
+Odwolujacy[].pelnomocnik.nazwa                    8     1     1  0.889  0.889  0.889
+Odwolujacy[].przez-pelnomocnika                  10     0     0  1.000  1.000  1.000
+Odwolujacy[].regon                                6     0     0  1.000  1.000  1.000
+Zamawiajacy[].nazwa                               7     4     4  0.636  0.636  0.636
+Zamawiajacy[].nip                                 8     0     0  1.000  1.000  1.000
+Zamawiajacy[].prowadzacy_postepowanie             2     0     0  1.000  1.000  1.000
+Zamawiajacy[].regon                               3     0     0  1.000  1.000  1.000
+ZamowieniePubliczne.numer_bzp                     5     0     0  1.000  1.000  1.000
+ZamowieniePubliczne.numer_postepowania           10     0     0  1.000  1.000  1.000
+ZamowieniePubliczne.numer_ted                     7     0     0  1.000  1.000  1.000
+ZamowieniePubliczne.tytul                         9     1     1  0.900  0.900  0.900
+mocodawca[].data.imie_nazwisko                    1     0     0  1.000  1.000  1.000
+mocodawca[].data.krs                             10     0     0  1.000  1.000  1.000
+mocodawca[].data.nazwa                            9     2     1  0.818  0.900  0.857
+mocodawca[].data.nip                             10     1     1  0.909  0.909  0.909
+mocodawca[].data.typ                             11     0     0  1.000  1.000  1.000
+mocodawca[].podpisujacy[].imie_nazwisko          13     1     1  0.929  0.929  0.929
+pelnomocnicy[].imie_nazwisko                     17     0     0  1.000  1.000  1.000
+pelnomocnicy[].pesel                              4     0     0  1.000  1.000  1.000
+przelew_bankowy.data_operacji                     7     1     3  0.875  0.700  0.778
+przelew_bankowy.kwota                            10     0     0  1.000  1.000  1.000
+przelew_bankowy.na_rachunek                       4     0     6  1.000  0.400  0.571
+przelew_bankowy.numer_transakcji                  3     1     1  0.750  0.750  0.750
+przelew_bankowy.tytul                             2     8     8  0.200  0.200  0.200
+przelew_bankowy.z_rachunku                        8     0     2  1.000  0.800  0.889
+
+dokumenty (z referencją):        30
+F1 (micro):                      0.9064
+precision / recall:              0.9200 / 0.8932
+PDF z błędem (awaria):           0 (referencji utraconych: 0)
+F1 bez dokumentów z błędem:      0.9064 (P 0.9200 / R 0.8932)
+exact match na dokument:         0.4667
+poprawna klasyfikacja:           1.0000
+poprawne cytaty:                 0.9931
+null przy polach z referencją:   0.0356

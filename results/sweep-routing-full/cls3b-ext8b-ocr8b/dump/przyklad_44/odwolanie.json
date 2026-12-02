@@ -1,0 +1,167 @@
+{
+  "source": "odwolanie.pdf",
+  "class": "odwolanie",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "OdwolanieKIO": {
+      "data": "2026-03-18",
+      "czynnosc_dzien": "2026-03-11",
+      "czynnosc_powod_id": 5,
+      "czynnosc_opis": "Modyfikacja treści SWZ",
+      "miejscowosc": "Lublin"
+    },
+    "Odwolujacy": [
+      {
+        "krs": null,
+        "nazwa": "DUDEK-TECH Jarosław Dudek",
+        "nip": "9994150873",
+        "regon": "999603218",
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Natalia Górecka, Łukasz Sikora",
+          "nazwa": "Kancelaria Adwokacka Górecka Sikora s.c.",
+          "mail": "kancelaria@goreckasikora.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": "9995721046",
+        "nazwa": "Lubelskie Przedsiębiorstwo Wodociągów i Kanalizacji sp. z o.o.",
+        "nip": "9991184529",
+        "regon": "999437085",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": "2026/BZP00999731",
+      "numer_postepowania": "LPWiK/ZP/2026/09",
+      "numer_ted": null,
+      "tytul": "Dostawa i wdrożenie systemu telemetrii i monitoringu sieci wodociągowej wraz z dostawą przepływomierzy elektromagnetycznych"
+    }
+  },
+  "reference": {
+    "OdwolanieKIO": {
+      "data": "2026-03-18",
+      "czynnosc_dzien": "2026-03-09",
+      "czynnosc_powod_id": 6,
+      "czynnosc_opis": "Odpowiedzi/wyjaśnienia do SWZ",
+      "miejscowosc": "Lublin"
+    },
+    "Odwolujacy": [
+      {
+        "krs": null,
+        "nazwa": "DUDEK-TECH Jarosław Dudek",
+        "nip": "9994150873",
+        "regon": "999603218",
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Natalia Górecka",
+          "nazwa": "Kancelaria Adwokacka Górecka Sikora s.c.",
+          "mail": "kancelaria@goreckasikora.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": "9995721046",
+        "nazwa": "Lubelskie Przedsiębiorstwo Wodociągów i Kanalizacji sp. z o.o.",
+        "nip": "9991184529",
+        "regon": "999437085",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": "2026/BZP00999731",
+      "numer_postepowania": "LPWiK/ZP/2026/09",
+      "numer_ted": null,
+      "tytul": "Dostawa i wdrożenie systemu telemetrii i monitoringu sieci wodociągowej wraz z dostawą przepływomierzy elektromagnetycznych"
+    }
+  },
+  "diffs": [
+    {
+      "field": "OdwolanieKIO.czynnosc_dzien",
+      "predicted": "2026-03-11",
+      "expected": "2026-03-09",
+      "status": "wrong"
+    },
+    {
+      "field": "OdwolanieKIO.czynnosc_opis",
+      "predicted": "modyfikacja treści swz",
+      "expected": "odpowiedzi/wyjaśnienia do swz",
+      "status": "wrong"
+    },
+    {
+      "field": "OdwolanieKIO.czynnosc_powod_id",
+      "predicted": 5.0,
+      "expected": 6.0,
+      "status": "wrong"
+    },
+    {
+      "field": "Odwolujacy[nip=9994150873].pelnomocnik.imie_nazwisko",
+      "predicted": "natalia górecka, łukasz sikora",
+      "expected": "natalia górecka",
+      "status": "wrong"
+    }
+  ],
+  "trace": {
+    "source": "odwolanie.pdf",
+    "class": "odwolanie",
+    "ocr_used": false,
+    "quotes": {
+      "OdwolanieKIO.data": "Lublin, 18.03.2026 r.",
+      "OdwolanieKIO.czynnosc_dzien": "Zamawiający w dniu 11 marca 2026 r. dokonał modyfikacji treści SWZ, nie przedłużając terminu składania ofert wyznaczonego na dzień 2 kwietnia 2026 r.",
+      "OdwolanieKIO.czynnosc_powod_id": "modyfikacji treści SWZ dokonanej w dniu 11 marca 2026 r. bez przedłużenia terminu składania ofert",
+      "OdwolanieKIO.miejscowosc": "Lublin, 18.03.2026 r.",
+      "Odwolujacy[0].krs": null,
+      "Odwolujacy[0].nazwa": "Odwołujący: DUDEK-TECH Jarosław Dudek",
+      "Odwolujacy[0].nip": "NIP: 9994150873",
+      "Odwolujacy[0].regon": "REGON: 999603218",
+      "Odwolujacy[0].przez-pelnomocnika": "reprezentowany przez: adw. Natalia Górecka, adw. Łukasz Sikora",
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": "adw. Natalia Górecka, adw. Łukasz Sikora",
+      "Odwolujacy[0].pelnomocnik.nazwa": "adres do korespondencji: Kancelaria Adwokacka Górecka Sikora s.c.",
+      "Odwolujacy[0].pelnomocnik.mail": "e-mail: kancelaria@goreckasikora.example",
+      "Zamawiajacy[0].krs": "KRS: 9995721046",
+      "Zamawiajacy[0].nazwa": "Zamawiający: Lubelskie Przedsiębiorstwo Wodociągów i Kanalizacji sp. z o.o.",
+      "Zamawiajacy[0].nip": "NIP: 9991184529",
+      "Zamawiajacy[0].regon": "REGON: 999437085",
+      "Zamawiajacy[0].prowadzacy_postepowanie": null,
+      "ZamowieniePubliczne.numer_bzp": "ogłoszenie o zamówieniu w Biuletynie Zamówień Publicznych nr 2026/BZP 00999731",
+      "ZamowieniePubliczne.numer_postepowania": "nr referencyjny: LPWiK/ZP/2026/09",
+      "ZamowieniePubliczne.numer_ted": null,
+      "ZamowieniePubliczne.tytul": "postępowania o udzielenie zamówienia publicznego prowadzonego w trybie przetargu nieograniczonego pn. \"Dostawa i wdrożenie systemu telemetrii i monitoringu sieci wodociągowej wraz z dostawą przepływomierzy elektromagnetycznych\""
+    },
+    "citation_ok": {
+      "OdwolanieKIO.data": true,
+      "OdwolanieKIO.czynnosc_dzien": true,
+      "OdwolanieKIO.czynnosc_powod_id": true,
+      "OdwolanieKIO.miejscowosc": true,
+      "Odwolujacy[0].nazwa": true,
+      "Odwolujacy[0].nip": true,
+      "Odwolujacy[0].regon": true,
+      "Odwolujacy[0].przez-pelnomocnika": true,
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": true,
+      "Odwolujacy[0].pelnomocnik.nazwa": true,
+      "Odwolujacy[0].pelnomocnik.mail": true,
+      "Zamawiajacy[0].krs": true,
+      "Zamawiajacy[0].nazwa": true,
+      "Zamawiajacy[0].nip": true,
+      "Zamawiajacy[0].regon": true,
+      "ZamowieniePubliczne.numer_bzp": true,
+      "ZamowieniePubliczne.numer_postepowania": true,
+      "ZamowieniePubliczne.tytul": true
+    },
+    "nulled": [],
+    "warnings": [
+      "Odwolujacy[0].nip: niepoprawna suma kontrolna",
+      "Odwolujacy[0].regon: niepoprawna suma kontrolna",
+      "Zamawiajacy[0].nip: niepoprawna suma kontrolna",
+      "Zamawiajacy[0].regon: niepoprawna suma kontrolna"
+    ],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 8.65,
+    "read_seconds": 0.06
+  }
+}

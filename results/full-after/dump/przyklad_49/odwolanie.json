@@ -1,0 +1,144 @@
+{
+  "source": "odwolanie.pdf",
+  "class": "odwolanie",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "OdwolanieKIO": {
+      "data": "2026-07-03",
+      "czynnosc_dzien": "2026-06-28",
+      "czynnosc_powod_id": 10,
+      "czynnosc_opis": "Zaniechanie unieważnienia postępowania",
+      "miejscowosc": "Gdańsk"
+    },
+    "Odwolujacy": [
+      {
+        "krs": "9998920417",
+        "nazwa": "Altrona Farmacja sp.k.",
+        "nip": "9994895854",
+        "regon": "999640601",
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Cezary Sikorski",
+          "nazwa": "Kancelaria Adwokacka Sikorski sp.p.",
+          "mail": "sikorski@sikorskikancelaria.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": "9997131107",
+        "nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Kamionnej",
+        "nip": "9994615677",
+        "regon": "999520961",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": "2026/BZP00999201",
+      "numer_postepowania": "ZZP-11/2026",
+      "numer_ted": "999983-2026",
+      "tytul": "Dostawa sprzętu do sterylizacji wraz z serwisem gwarancyjnym"
+    }
+  },
+  "reference": {
+    "OdwolanieKIO": {
+      "data": "2026-07-03",
+      "czynnosc_dzien": "2026-06-28",
+      "czynnosc_powod_id": 10,
+      "czynnosc_opis": "Zaniechanie unieważnienia postępowania",
+      "miejscowosc": "Gdańsk"
+    },
+    "Odwolujacy": [
+      {
+        "krs": "9998920417",
+        "nazwa": "Altrona Farmacja sp.k.",
+        "nip": "9994895854",
+        "regon": "999640601",
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Cezary Sikorski",
+          "nazwa": "Kancelaria Adwokacka Sikorski sp.p.",
+          "mail": "sikorski@sikorskikancelaria.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": "9997131107",
+        "nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Kamionnej",
+        "nip": "9994615677",
+        "regon": "999520961",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": "2026/BZP00999201",
+      "numer_postepowania": "ZZP-11/2026",
+      "numer_ted": "999983-2026",
+      "tytul": "Dostawa sprzętu do sterylizacji wraz z serwisem gwarancyjnym"
+    }
+  },
+  "diffs": [],
+  "trace": {
+    "source": "odwolanie.pdf",
+    "class": "odwolanie",
+    "ocr_used": false,
+    "quotes": {
+      "OdwolanieKIO.data": "Gdańsk, 3 lipca 2026 roku",
+      "OdwolanieKIO.czynnosc_dzien": "Zamawiający w dniu 28 czerwca 2026 roku przekazał informację o wyborze oferty najkorzystniejszej wykonawcy Kalmor Farmacja sp. z o.o. sp.k., zaniechawszy unieważnienia postępowania",
+      "OdwolanieKIO.czynnosc_powod_id": "zaniechaniu unieważnienia postępowania obarczonego wadą niemożliwą do usunięcia",
+      "OdwolanieKIO.miejscowosc": "Gdańsk, 3 lipca 2026 roku",
+      "Odwolujacy[0].krs": "KRS: 9998920417",
+      "Odwolujacy[0].nazwa": "Altrona Farmacja sp.k.",
+      "Odwolujacy[0].nip": "NIP: 9994895854",
+      "Odwolujacy[0].regon": "REGON: 999640601",
+      "Odwolujacy[0].przez-pelnomocnika": "reprezentowany przez: r. pr. Cezary Sikorski, adw. Igor Majewski",
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": "Cezary Sikorski, r. pr.",
+      "Odwolujacy[0].pelnomocnik.nazwa": "Kancelaria Adwokacka Sikorski sp.p.",
+      "Odwolujacy[0].pelnomocnik.mail": "e-mail: sikorski@sikorskikancelaria.example",
+      "Zamawiajacy[0].krs": "KRS: 9997131107",
+      "Zamawiajacy[0].nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Kamionnej",
+      "Zamawiajacy[0].nip": "NIP: 9994615677",
+      "Zamawiajacy[0].regon": "REGON: 999520961",
+      "Zamawiajacy[0].prowadzacy_postepowanie": null,
+      "ZamowieniePubliczne.numer_bzp": "ogłoszenie o zamówieniu w Biuletynie Zamówień Publicznych nr 2026/BZP 00999201",
+      "ZamowieniePubliczne.numer_postepowania": "nr referencyjny: ZZP-11/2026",
+      "ZamowieniePubliczne.numer_ted": "ogłoszenie w Dzienniku Urzędowym Unii Europejskiej nr 2026/S 241-999983",
+      "ZamowieniePubliczne.tytul": "Dostawa sprzętu do sterylizacji wraz z serwisem gwarancyjnym"
+    },
+    "citation_ok": {
+      "OdwolanieKIO.data": true,
+      "OdwolanieKIO.czynnosc_dzien": true,
+      "OdwolanieKIO.czynnosc_powod_id": true,
+      "OdwolanieKIO.miejscowosc": true,
+      "Odwolujacy[0].krs": true,
+      "Odwolujacy[0].nazwa": true,
+      "Odwolujacy[0].nip": true,
+      "Odwolujacy[0].regon": true,
+      "Odwolujacy[0].przez-pelnomocnika": true,
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": true,
+      "Odwolujacy[0].pelnomocnik.nazwa": true,
+      "Odwolujacy[0].pelnomocnik.mail": true,
+      "Zamawiajacy[0].krs": true,
+      "Zamawiajacy[0].nazwa": true,
+      "Zamawiajacy[0].nip": true,
+      "Zamawiajacy[0].regon": true,
+      "ZamowieniePubliczne.numer_bzp": true,
+      "ZamowieniePubliczne.numer_postepowania": true,
+      "ZamowieniePubliczne.numer_ted": true,
+      "ZamowieniePubliczne.tytul": true
+    },
+    "nulled": [],
+    "warnings": [
+      "Odwolujacy[0].nip: niepoprawna suma kontrolna",
+      "Odwolujacy[0].regon: niepoprawna suma kontrolna",
+      "Zamawiajacy[0].nip: niepoprawna suma kontrolna",
+      "Zamawiajacy[0].regon: niepoprawna suma kontrolna"
+    ],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 15.57,
+    "read_seconds": 0.04
+  }
+}

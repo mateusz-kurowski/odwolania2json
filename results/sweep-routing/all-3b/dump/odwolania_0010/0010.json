@@ -1,0 +1,144 @@
+{
+  "source": "0010.pdf",
+  "class": "odwolanie",
+  "error": null,
+  "ocr_used": true,
+  "prediction": {
+    "OdwolanieKIO": {
+      "data": "2026-03-31",
+      "czynnosc_dzien": "2026-03-26",
+      "czynnosc_powod_id": 5,
+      "czynnosc_opis": "Modyfikacja treści SWZ",
+      "miejscowosc": "Toruń"
+    },
+    "Odwolujacy": [
+      {
+        "krs": null,
+        "nazwa": "Paweł Brzozowski Asterion Usługi Techniczne",
+        "nip": "9996635512",
+        "regon": null,
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Andrzej Wróbel",
+          "nazwa": "Kancelaria Radcy Prawnego Andrzej Wróbel",
+          "mail": "a.wrobel@wrobel-kancelaria.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": null,
+        "nazwa": "Miejski Ośrodek Sportu i Rekreacji w Olszanowie",
+        "nip": "9994796961",
+        "regon": null,
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": "2026/BZP00000000",
+      "numer_postepowania": "ZP/107/2026",
+      "numer_ted": null,
+      "tytul": "Dostawa energii elektrycznej do obiektów Zamawiającego w latach 2027-2028"
+    }
+  },
+  "reference": {
+    "OdwolanieKIO": {
+      "data": "2026-03-31",
+      "czynnosc_dzien": "2026-03-26",
+      "czynnosc_powod_id": 5,
+      "czynnosc_opis": "Modyfikacja treści SWZ",
+      "miejscowosc": "Toruń"
+    },
+    "Odwolujacy": [
+      {
+        "krs": null,
+        "nazwa": "Paweł Brzozowski Asterion Usługi Techniczne",
+        "nip": "9996635512",
+        "regon": null,
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Andrzej Wróbel",
+          "nazwa": "Kancelaria Radcy Prawnego Andrzej Wróbel",
+          "mail": "a.wrobel@wrobel-kancelaria.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": null,
+        "nazwa": "Miejski Ośrodek Sportu i Rekreacji w Olszanowie",
+        "nip": "9994796961",
+        "regon": null,
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": null,
+      "numer_postepowania": "ZP/107/2026",
+      "numer_ted": "209925-2026",
+      "tytul": "Dostawa energii elektrycznej do obiektów Zamawiającego w latach 2027-2028"
+    }
+  },
+  "diffs": [
+    {
+      "field": "ZamowieniePubliczne.numer_bzp",
+      "predicted": "2026/bzp00000000",
+      "expected": null,
+      "status": "extra"
+    },
+    {
+      "field": "ZamowieniePubliczne.numer_ted",
+      "predicted": null,
+      "expected": "209925-2026",
+      "status": "missing"
+    }
+  ],
+  "trace": {
+    "source": "0010.pdf",
+    "class": "odwolanie",
+    "ocr_used": true,
+    "quotes": {
+      "OdwolanieKIO.data": "Toruń, dnia 31 marca 2026 roku",
+      "OdwolanieKIO.czynnosc_dzien": "modyfikacji treści SWZ dokonanej przez Zamawiającego i opublikowanej w dniu 26 marca 2026 roku",
+      "OdwolanieKIO.czynnosc_powod_id": "modyfikacji treści SWZ dokonanej przez Zamawiającego",
+      "OdwolanieKIO.miejscowosc": "Kancelaria Radcy Prawnego Andrzej Wróbel, ul. Parkowa 113A, 20-665 Lublin – ale nagłówek pierwszej strony zawiera Toruń, dnia 31 marca 2026 roku",
+      "Odwolujacy[0].krs": "Nie podano KRS w dokumencie",
+      "Odwolujacy[0].nazwa": "Paweł Brzozowski prowadzący działalność gospodarczą pod firmą Paweł Brzozowski Asterion Usługi Techniczne",
+      "Odwolujacy[0].nip": "NIP: 999-66-35-512",
+      "Odwolujacy[0].regon": "Nie podano REGON w dokumencie",
+      "Odwolujacy[0].przez-pelnomocnika": "reprezentowany przez pełnomocnika",
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": "radca prawny Andrzej Wróbel",
+      "Odwolujacy[0].pelnomocnik.nazwa": "adres do korespondencji: Kancelaria Radcy Prawnego Andrzej Wróbel, ul. Parkowa 113A, 20-665 Lublin",
+      "Odwolujacy[0].pelnomocnik.mail": "e-mail: a.wrobel@wrobel-kancelaria.example",
+      "Zamawiajacy[0].krs": "Nie podano KRS",
+      "Zamawiajacy[0].nazwa": "Zamawiający: Miejski Ośrodek Sportu i Rekreacji w Olszanowie",
+      "Zamawiajacy[0].nip": "NIP: 999-47-96-961",
+      "Zamawiajacy[0].regon": "Nie podano REGON",
+      "Zamawiajacy[0].prowadzacy_postepowanie": "Brak informacji o prowadzącym postępowanie",
+      "ZamowieniePubliczne.numer_bzp": "Niepoprawny numer BZP w tekście: '209925-2026' – nie jest formatem BZP. Poprawiona interpretacja: brak numeru BZP w dokumencie, ale tytuł postępowania jest: 'Dostawa energii elektrycznej do obiektów Zamawiającego w latach 2027-2028' oraz numer referencyjny: ZP/107/2026",
+      "ZamowieniePubliczne.numer_postepowania": "nr referencyjny: ZP/107/2026",
+      "ZamowieniePubliczne.numer_ted": "Nie podano numeru ogłoszenia TED",
+      "ZamowieniePubliczne.tytul": "postępowania o udzielenie zamówienia publicznego prowadzonego w trybie podstawowym bez negocjacji pn. „Dostawa energii elektrycznej do obiektów Zamawiającego w latach 2027-2028”"
+    },
+    "citation_ok": {
+      "OdwolanieKIO.data": true,
+      "OdwolanieKIO.czynnosc_dzien": true,
+      "OdwolanieKIO.czynnosc_powod_id": true,
+      "OdwolanieKIO.miejscowosc": false,
+      "Odwolujacy[0].nazwa": true,
+      "Odwolujacy[0].nip": true,
+      "Odwolujacy[0].przez-pelnomocnika": true,
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": true,
+      "Odwolujacy[0].pelnomocnik.nazwa": true,
+      "Odwolujacy[0].pelnomocnik.mail": true,
+      "Zamawiajacy[0].nazwa": true,
+      "Zamawiajacy[0].nip": true,
+      "ZamowieniePubliczne.numer_bzp": false,
+      "ZamowieniePubliczne.numer_postepowania": true,
+      "ZamowieniePubliczne.tytul": true
+    },
+    "nulled": [],
+    "retries": 1,
+    "truncated": false
+  }
+}

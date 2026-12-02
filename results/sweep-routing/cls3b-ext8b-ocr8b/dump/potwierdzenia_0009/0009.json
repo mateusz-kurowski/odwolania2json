@@ -1,0 +1,57 @@
+{
+  "source": "0009.pdf",
+  "class": "przelew",
+  "error": null,
+  "ocr_used": true,
+  "prediction": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-06-03",
+      "kwota": 10000.0,
+      "na_rachunek": "60101010100081362231000000",
+      "numer_transakcji": null,
+      "tytul": "WPIS OD ODWOŁANIA; DA.ZP.242.13.2026, MIEJSKI OŚRODEK SPORTU I REKREACJI W OLSZANOWIE",
+      "z_rachunku": "49102054600592979214155903"
+    }
+  },
+  "reference": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-06-03",
+      "kwota": 10000.0,
+      "na_rachunek": "60101010100081362231000000",
+      "numer_transakcji": null,
+      "tytul": "WPIS OD ODWOŁANIA, DA.ZP.242.13.2026, MIEJSKI OŚRODEK SPORTU I REKREACJI W OLSZANOWIE",
+      "z_rachunku": "49102054600592979214155903"
+    }
+  },
+  "diffs": [
+    {
+      "field": "przelew_bankowy.tytul",
+      "predicted": "wpis od odwołania; da.zp.242.13.2026, miejski ośrodek sportu i rekreacji w olszanowie",
+      "expected": "wpis od odwołania, da.zp.242.13.2026, miejski ośrodek sportu i rekreacji w olszanowie",
+      "status": "wrong"
+    }
+  ],
+  "trace": {
+    "source": "0009.pdf",
+    "class": "przelew",
+    "ocr_used": true,
+    "quotes": {
+      "przelew_bankowy.data_operacji": "Data operacji: 2026-06-03",
+      "przelew_bankowy.kwota": "Kwota: -10 000,00 PLN",
+      "przelew_bankowy.na_rachunek": "Rachunek odbiorcy: 60101010100081362231000000",
+      "przelew_bankowy.numer_transakcji": null,
+      "przelew_bankowy.tytul": "Tytuł: WPIS OD ODWOŁANIA; DA.ZP.242.13.2026, MIEJSKI OŚRODEK SPORTU I REKREACJI W OLSZANOWIE",
+      "przelew_bankowy.z_rachunku": "Numer rachunku: 49 1020 5460 0592 9792 1415 5903"
+    },
+    "citation_ok": {
+      "przelew_bankowy.data_operacji": true,
+      "przelew_bankowy.kwota": true,
+      "przelew_bankowy.na_rachunek": true,
+      "przelew_bankowy.tytul": true,
+      "przelew_bankowy.z_rachunku": true
+    },
+    "nulled": [],
+    "retries": 0,
+    "truncated": false
+  }
+}

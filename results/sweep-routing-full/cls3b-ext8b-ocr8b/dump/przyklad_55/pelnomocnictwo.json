@@ -1,0 +1,97 @@
+{
+  "source": "pelnomocnictwo.pdf",
+  "class": "pelnomocnictwo",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9996527940",
+          "nazwa": "Holdex Dystrybucja Medyczna sp. z o.o.",
+          "nip": "9998884068",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Natalia Mazur"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Renata Kowalczyk",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Renata Jabłońska",
+        "pesel": null
+      }
+    ]
+  },
+  "reference": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9996527940",
+          "nazwa": "Holdex Dystrybucja Medyczna sp. z o.o.",
+          "nip": "9998884068",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Natalia Mazur"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Renata Kowalczyk",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Renata Jabłońska",
+        "pesel": null
+      }
+    ]
+  },
+  "diffs": [],
+  "trace": {
+    "source": "pelnomocnictwo.pdf",
+    "class": "pelnomocnictwo",
+    "ocr_used": false,
+    "quotes": {
+      "mocodawca[0].data.imie_nazwisko": null,
+      "mocodawca[0].data.krs": "KRS 9996527940",
+      "mocodawca[0].data.nazwa": "Holdex Dystrybucja Medyczna sp. z o.o.",
+      "mocodawca[0].data.nip": "NIP 9998884068",
+      "mocodawca[0].data.typ": "sp. z o.o.",
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": "Natalia Mazur",
+      "pelnomocnicy[0].imie_nazwisko": "r. pr. Renata Kowalczyk",
+      "pelnomocnicy[0].pesel": null,
+      "pelnomocnicy[1].imie_nazwisko": "r. pr. Renata Jabłońska",
+      "pelnomocnicy[1].pesel": null
+    },
+    "citation_ok": {
+      "mocodawca[0].data.krs": true,
+      "mocodawca[0].data.nazwa": true,
+      "mocodawca[0].data.nip": true,
+      "mocodawca[0].data.typ": true,
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": true,
+      "pelnomocnicy[0].imie_nazwisko": true,
+      "pelnomocnicy[1].imie_nazwisko": true
+    },
+    "nulled": [],
+    "warnings": [
+      "mocodawca[0].data.nip: niepoprawna suma kontrolna"
+    ],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 3.66,
+    "read_seconds": 0.01
+  }
+}

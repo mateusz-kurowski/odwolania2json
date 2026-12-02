@@ -1,0 +1,62 @@
+{
+  "source": "potwierdzenie_przelewu.pdf",
+  "class": "przelew",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-07-01",
+      "kwota": 50.0,
+      "na_rachunek": "29915400023241714372534330",
+      "numer_transakcji": "CEN2607039744499",
+      "tytul": "opłata skarbowa od pełnomocnictwa dla Cezary Sikorski i Igor Majewski w postępowaniu przed KIO w przetargu ZZP-11/2026 CEN2607039744499",
+      "z_rachunku": null
+    }
+  },
+  "reference": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-07-01",
+      "kwota": 50.0,
+      "na_rachunek": "29915400023241714372534330",
+      "numer_transakcji": "CEN2607039744499",
+      "tytul": "opłata skarbowa od pełnomocnictwa dla Cezary Sikorski i Igor Majewski w postępowaniu przed KIO w przetargu ZZP-11/2026 CEN2607039744499",
+      "z_rachunku": "87767998528637357156751729"
+    }
+  },
+  "diffs": [
+    {
+      "field": "przelew_bankowy.z_rachunku",
+      "predicted": null,
+      "expected": "87767998528637357156751729",
+      "status": "missing"
+    }
+  ],
+  "trace": {
+    "source": "potwierdzenie_przelewu.pdf",
+    "class": "przelew",
+    "ocr_used": false,
+    "quotes": {
+      "przelew_bankowy.data_operacji": "Data operacji 01.07.2026",
+      "przelew_bankowy.kwota": "Kwota 50,00 PLN",
+      "przelew_bankowy.na_rachunek": "PL29 9154 0002 3241 7143 7253 4330",
+      "przelew_bankowy.numer_transakcji": "Numer referencyjny CEN2607039744499",
+      "przelew_bankowy.tytul": "Tytuł przelewu opłata skarbowa od pełnomocnictwa dla Cezary Sikorski i Igor Majewski w postępowaniu przed KIO w przetargu ZZP-11/2026 CEN2607039744499",
+      "przelew_bankowy.z_rachunku": "PL87 7679 9852 8637 3571 5675 1729"
+    },
+    "citation_ok": {
+      "przelew_bankowy.data_operacji": true,
+      "przelew_bankowy.kwota": true,
+      "przelew_bankowy.na_rachunek": true,
+      "przelew_bankowy.numer_transakcji": true,
+      "przelew_bankowy.tytul": true
+    },
+    "nulled": [
+      "przelew_bankowy.z_rachunku"
+    ],
+    "warnings": [],
+    "retries": 1,
+    "truncated": false,
+    "seconds": 9.89,
+    "read_seconds": 0.01
+  }
+}

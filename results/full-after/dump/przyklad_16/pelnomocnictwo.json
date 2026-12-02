@@ -1,0 +1,105 @@
+{
+  "source": "pelnomocnictwo.pdf",
+  "class": "pelnomocnictwo",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9995891101",
+          "nazwa": "Umbria Serwis S.A.",
+          "nip": "9994524790",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Marek Dobrowolski"
+          },
+          {
+            "imie_nazwisko": "Ryszard Biernacki"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Cezary Szymanski",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Patrycja Bąkiewicz",
+        "pesel": null
+      }
+    ]
+  },
+  "reference": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9995891101",
+          "nazwa": "Umbria Serwis S.A.",
+          "nip": "9994524790",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Marek Dobrowolski"
+          },
+          {
+            "imie_nazwisko": "Ryszard Biernacki"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Cezary Szymanski",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Patrycja Bąkiewicz",
+        "pesel": null
+      }
+    ]
+  },
+  "diffs": [],
+  "trace": {
+    "source": "pelnomocnictwo.pdf",
+    "class": "pelnomocnictwo",
+    "ocr_used": false,
+    "quotes": {
+      "mocodawca[0].data.imie_nazwisko": null,
+      "mocodawca[0].data.krs": "KRS 9995891101",
+      "mocodawca[0].data.nazwa": "Umbria Serwis S.A.",
+      "mocodawca[0].data.nip": "NIP 9994524790",
+      "mocodawca[0].data.typ": "Umbria Serwis S.A.",
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": "Marek Dobrowolski",
+      "mocodawca[0].podpisujacy[1].imie_nazwisko": "Ryszard Biernacki",
+      "pelnomocnicy[0].imie_nazwisko": "adw. Cezary Szymanski",
+      "pelnomocnicy[0].pesel": null,
+      "pelnomocnicy[1].imie_nazwisko": "adw. Patrycja Bąkiewicz",
+      "pelnomocnicy[1].pesel": null
+    },
+    "citation_ok": {
+      "mocodawca[0].data.krs": true,
+      "mocodawca[0].data.nazwa": true,
+      "mocodawca[0].data.nip": true,
+      "mocodawca[0].data.typ": true,
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": true,
+      "mocodawca[0].podpisujacy[1].imie_nazwisko": true,
+      "pelnomocnicy[0].imie_nazwisko": true,
+      "pelnomocnicy[1].imie_nazwisko": true
+    },
+    "nulled": [],
+    "warnings": [
+      "mocodawca[0].data.nip: niepoprawna suma kontrolna"
+    ],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 3.75,
+    "read_seconds": 0.01
+  }
+}

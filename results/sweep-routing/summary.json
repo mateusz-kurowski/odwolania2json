@@ -1,0 +1,134 @@
+[
+  {
+    "name": "all-8b",
+    "model": "mistralai/ministral-8b-2512",
+    "error": null,
+    "models_used": [
+      "mistralai/ministral-8b-2512"
+    ],
+    "avg_params_b": 8.0,
+    "size_points": 20,
+    "micro_f1": 0.9148580968280468,
+    "precision": 0.9448275862068966,
+    "recall": 0.8867313915857605,
+    "docs": 30,
+    "errors": 1,
+    "citation_ok_rate": 0.9964285714285714,
+    "mode": "hybrid",
+    "usage": {
+      "calls": 61,
+      "prompt_tokens": 165086,
+      "completion_tokens": 21259,
+      "total_tokens": 186345,
+      "by_model": {
+        "mistralai/ministral-8b-2512": {
+          "calls": 61,
+          "prompt_tokens": 165086,
+          "completion_tokens": 21259
+        }
+      }
+    }
+  },
+  {
+    "name": "all-3b",
+    "model": "mistralai/ministral-3b-2512",
+    "error": null,
+    "models_used": [
+      "mistralai/ministral-3b-2512"
+    ],
+    "avg_params_b": 3.0,
+    "size_points": 20,
+    "micro_f1": 0.8644067796610169,
+    "precision": 0.9074733096085409,
+    "recall": 0.8252427184466019,
+    "docs": 30,
+    "errors": 0,
+    "citation_ok_rate": 0.92,
+    "mode": "hybrid",
+    "usage": {
+      "calls": 85,
+      "prompt_tokens": 268848,
+      "completion_tokens": 36404,
+      "total_tokens": 305252,
+      "by_model": {
+        "mistralai/ministral-3b-2512": {
+          "calls": 85,
+          "prompt_tokens": 268848,
+          "completion_tokens": 36404
+        }
+      }
+    }
+  },
+  {
+    "name": "cls3b-ext8b-ocr8b",
+    "model": "mistralai/ministral-8b-2512",
+    "error": null,
+    "models_used": [
+      "mistralai/ministral-3b-2512",
+      "mistralai/ministral-8b-2512"
+    ],
+    "avg_params_b": 5.5,
+    "size_points": 20,
+    "micro_f1": 0.9256198347107437,
+    "precision": 0.9459459459459459,
+    "recall": 0.9061488673139159,
+    "docs": 30,
+    "errors": 1,
+    "citation_ok_rate": 0.993006993006993,
+    "mode": "hybrid",
+    "usage": {
+      "calls": 62,
+      "prompt_tokens": 166388,
+      "completion_tokens": 21529,
+      "total_tokens": 187917,
+      "by_model": {
+        "mistralai/ministral-3b-2512": {
+          "calls": 29,
+          "prompt_tokens": 28180,
+          "completion_tokens": 357
+        },
+        "mistralai/ministral-8b-2512": {
+          "calls": 33,
+          "prompt_tokens": 138208,
+          "completion_tokens": 21172
+        }
+      }
+    }
+  },
+  {
+    "name": "cls3b-ext8b-ocr3b",
+    "model": "mistralai/ministral-8b-2512",
+    "error": null,
+    "models_used": [
+      "mistralai/ministral-3b-2512",
+      "mistralai/ministral-8b-2512"
+    ],
+    "avg_params_b": 5.5,
+    "size_points": 20,
+    "micro_f1": 0.9064039408866995,
+    "precision": 0.92,
+    "recall": 0.8932038834951457,
+    "docs": 30,
+    "errors": 0,
+    "citation_ok_rate": 0.993103448275862,
+    "mode": "hybrid",
+    "usage": {
+      "calls": 68,
+      "prompt_tokens": 173767,
+      "completion_tokens": 23344,
+      "total_tokens": 197111,
+      "by_model": {
+        "mistralai/ministral-3b-2512": {
+          "calls": 30,
+          "prompt_tokens": 29117,
+          "completion_tokens": 360
+        },
+        "mistralai/ministral-8b-2512": {
+          "calls": 38,
+          "prompt_tokens": 144650,
+          "completion_tokens": 22984
+        }
+      }
+    }
+  }
+]

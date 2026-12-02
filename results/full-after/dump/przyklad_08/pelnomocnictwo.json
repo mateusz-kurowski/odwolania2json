@@ -1,0 +1,138 @@
+{
+  "source": "pelnomocnictwo.pdf",
+  "class": "pelnomocnictwo",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9997927279",
+          "nazwa": "Umbria Rozwiązania sp. j.",
+          "nip": "9990600725",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Halina Ostrowczyk"
+          },
+          {
+            "imie_nazwisko": "Ryszard Lewandowski"
+          }
+        ]
+      },
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": null,
+          "nazwa": "Corvella Sieci sp. k.",
+          "nip": null,
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": null
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Bartosz Jastrzębski",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Oliwia Zajkowski",
+        "pesel": null
+      }
+    ]
+  },
+  "reference": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9997927279",
+          "nazwa": "Umbria Rozwiązania sp. j.",
+          "nip": "9990600725",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Halina Ostrowczyk"
+          },
+          {
+            "imie_nazwisko": "Ryszard Lewandowski"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Bartosz Jastrzębski",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Oliwia Zajkowski",
+        "pesel": null
+      }
+    ]
+  },
+  "diffs": [
+    {
+      "field": "mocodawca[+1].data.nazwa",
+      "predicted": "corvella sieci sp. k.",
+      "expected": null,
+      "status": "extra"
+    },
+    {
+      "field": "mocodawca[+1].data.typ",
+      "predicted": "osoba_prawna",
+      "expected": null,
+      "status": "extra"
+    }
+  ],
+  "trace": {
+    "source": "pelnomocnictwo.pdf",
+    "class": "pelnomocnictwo",
+    "ocr_used": false,
+    "quotes": {
+      "mocodawca[0].data.imie_nazwisko": null,
+      "mocodawca[0].data.krs": "KRS 9997927279",
+      "mocodawca[0].data.nazwa": "Mocodawca Umbria Rozwiązania sp. j.",
+      "mocodawca[0].data.nip": "NIP 9990600725",
+      "mocodawca[0].data.typ": "sp. j.",
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": "Halina Ostrowczyk",
+      "mocodawca[0].podpisujacy[1].imie_nazwisko": "Ryszard Lewandowski",
+      "mocodawca[1].data.imie_nazwisko": null,
+      "mocodawca[1].data.krs": null,
+      "mocodawca[1].data.nazwa": "Zamawiający Corvella Sieci sp. k.",
+      "mocodawca[1].data.nip": null,
+      "mocodawca[1].data.typ": "sp. k.",
+      "mocodawca[1].podpisujacy[0].imie_nazwisko": null,
+      "pelnomocnicy[0].imie_nazwisko": "adw. Bartosz Jastrzębski",
+      "pelnomocnicy[0].pesel": null,
+      "pelnomocnicy[1].imie_nazwisko": "adw. Oliwia Zajkowski",
+      "pelnomocnicy[1].pesel": null
+    },
+    "citation_ok": {
+      "mocodawca[0].data.krs": true,
+      "mocodawca[0].data.nazwa": true,
+      "mocodawca[0].data.nip": true,
+      "mocodawca[0].data.typ": true,
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": true,
+      "mocodawca[0].podpisujacy[1].imie_nazwisko": true,
+      "mocodawca[1].data.nazwa": true,
+      "mocodawca[1].data.typ": true,
+      "pelnomocnicy[0].imie_nazwisko": true,
+      "pelnomocnicy[1].imie_nazwisko": true
+    },
+    "nulled": [],
+    "warnings": [],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 4.94,
+    "read_seconds": 0.01
+  }
+}

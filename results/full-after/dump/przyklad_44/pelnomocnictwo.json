@@ -1,0 +1,109 @@
+{
+  "source": "pelnomocnictwo.pdf",
+  "class": "pelnomocnictwo",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": null,
+          "nazwa": "Jarosław Dudek prowadzący działalność gospodarczą pod firmą DUDEK-TECH",
+          "nip": "9994150873",
+          "typ": "osoba_fizyczna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Jarosław Dudek"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Natalia Górecka",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Łukasz Sikora",
+        "pesel": null
+      }
+    ]
+  },
+  "reference": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": "Jarosław Dudek",
+          "krs": null,
+          "nazwa": "DUDEK-TECH Jarosław Dudek",
+          "nip": "9994150873",
+          "typ": "osoba_fizyczna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Jarosław Dudek"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Natalia Górecka",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Łukasz Sikora",
+        "pesel": null
+      }
+    ]
+  },
+  "diffs": [
+    {
+      "field": "mocodawca[data.nip=9994150873].data.imie_nazwisko",
+      "predicted": null,
+      "expected": "jarosław dudek",
+      "status": "missing"
+    },
+    {
+      "field": "mocodawca[data.nip=9994150873].data.nazwa",
+      "predicted": "jarosław dudek prowadzący działalność gospodarczą pod firmą dudek-tech",
+      "expected": "dudek-tech jarosław dudek",
+      "status": "wrong"
+    }
+  ],
+  "trace": {
+    "source": "pelnomocnictwo.pdf",
+    "class": "pelnomocnictwo",
+    "ocr_used": false,
+    "quotes": {
+      "mocodawca[0].data.imie_nazwisko": null,
+      "mocodawca[0].data.krs": null,
+      "mocodawca[0].data.nazwa": "Jarosław Dudek, prowadzący działalność gospodarczą pod firmą DUDEK-TECH",
+      "mocodawca[0].data.nip": "NIP 9994150873",
+      "mocodawca[0].data.typ": "prowadzący działalność gospodarczą",
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": "Jarosław Dudek",
+      "pelnomocnicy[0].imie_nazwisko": "adw. Natalia Górecka",
+      "pelnomocnicy[0].pesel": null,
+      "pelnomocnicy[1].imie_nazwisko": "adw. Łukasz Sikora",
+      "pelnomocnicy[1].pesel": null
+    },
+    "citation_ok": {
+      "mocodawca[0].data.nazwa": true,
+      "mocodawca[0].data.nip": true,
+      "mocodawca[0].data.typ": true,
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": true,
+      "pelnomocnicy[0].imie_nazwisko": true,
+      "pelnomocnicy[1].imie_nazwisko": true
+    },
+    "nulled": [],
+    "warnings": [
+      "mocodawca[0].data.nip: niepoprawna suma kontrolna"
+    ],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 3.71,
+    "read_seconds": 0.01
+  }
+}

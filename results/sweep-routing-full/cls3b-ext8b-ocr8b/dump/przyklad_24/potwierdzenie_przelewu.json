@@ -1,0 +1,57 @@
+{
+  "source": "potwierdzenie_przelewu.pdf",
+  "class": "przelew",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-04-18",
+      "kwota": 200.0,
+      "na_rachunek": "37497545976859306820772856",
+      "numer_transakcji": "CEN2605065964069",
+      "tytul": "opłata skarbowa od pełnomocnictwa dla Halina Jabłończyk w postępowaniu przed KIO w przetargu ZP.548.2026 CEN2605065964069",
+      "z_rachunku": "21098240169258849380864560"
+    }
+  },
+  "reference": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-04-18",
+      "kwota": 200.0,
+      "na_rachunek": "37497545976859306820772856",
+      "numer_transakcji": "CEN2605065964069",
+      "tytul": "opłata skarbowa od pełnomocnictwa dla Halina Jabłończyk w postępowaniu przed KIO w przetargu ZP.548.2026 CEN2605065964069",
+      "z_rachunku": "21098240169258849380864560"
+    }
+  },
+  "diffs": [],
+  "trace": {
+    "source": "potwierdzenie_przelewu.pdf",
+    "class": "przelew",
+    "ocr_used": false,
+    "quotes": {
+      "przelew_bankowy.data_operacji": "DATA OPERACJI ........................ 2026-04-18",
+      "przelew_bankowy.kwota": "KWOTA OPERACJI ........................... 200,00",
+      "przelew_bankowy.na_rachunek": "PL37497545976859306820772856",
+      "przelew_bankowy.numer_transakcji": "IDENTYFIKATOR OPERACJI ......... CEN2605065964069",
+      "przelew_bankowy.tytul": "TYTUŁ: opłata skarbowa od pełnomocnictwa dla Halina Jabłończyk w postępowaniu przed KIO w przetargu ZP.548.2026 CEN2605065964069",
+      "przelew_bankowy.z_rachunku": "PL21098240169258849380864560"
+    },
+    "citation_ok": {
+      "przelew_bankowy.data_operacji": true,
+      "przelew_bankowy.kwota": true,
+      "przelew_bankowy.na_rachunek": true,
+      "przelew_bankowy.numer_transakcji": true,
+      "przelew_bankowy.tytul": true,
+      "przelew_bankowy.z_rachunku": true
+    },
+    "nulled": [],
+    "warnings": [
+      "przelew_bankowy.na_rachunek: niepoprawna suma kontrolna",
+      "przelew_bankowy.z_rachunku: niepoprawna suma kontrolna"
+    ],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 6.22,
+    "read_seconds": 0.01
+  }
+}

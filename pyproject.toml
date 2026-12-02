@@ -15,6 +15,9 @@ dependencies = [
     "python-dotenv",
 ]
 
+[project.urls]
+Repository = "https://github.com/mateusz-kurowski/odwolania2json"
+
 [project.optional-dependencies]
 # Opcjonalny OCR lokalny (wymaga też programu Tesseract w systemie, patrz README)
 tesseract = ["pytesseract"]

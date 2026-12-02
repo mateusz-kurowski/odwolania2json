@@ -1,0 +1,42 @@
+[
+  {
+    "name": "cls3b-ext8b-ocr8b",
+    "model": "mistralai/ministral-8b-2512",
+    "error": null,
+    "models_used": [
+      "mistralai/ministral-3b-2512",
+      "mistralai/ministral-8b-2512"
+    ],
+    "avg_params_b": 5.5,
+    "size_points": 20,
+    "micro_f1": 0.9841584158415841,
+    "precision": 0.9900398406374502,
+    "recall": 0.9783464566929134,
+    "docs": 180,
+    "errors": 0,
+    "citation_ok_rate": 0.9948665297741273,
+    "negatives_total": 4,
+    "negatives_accepted": 0,
+    "seconds_per_pdf": 3.33,
+    "projected_150_pdf_minutes": 8.3,
+    "mode": "hybrid",
+    "usage": {
+      "calls": 393,
+      "prompt_tokens": 1016325,
+      "completion_tokens": 139927,
+      "total_tokens": 1156252,
+      "by_model": {
+        "mistralai/ministral-3b-2512": {
+          "calls": 184,
+          "prompt_tokens": 177575,
+          "completion_tokens": 2031
+        },
+        "mistralai/ministral-8b-2512": {
+          "calls": 209,
+          "prompt_tokens": 838750,
+          "completion_tokens": 137896
+        }
+      }
+    }
+  }
+]

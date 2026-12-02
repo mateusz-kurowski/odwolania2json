@@ -1,0 +1,92 @@
+{
+  "source": "pelnomocnictwo.pdf",
+  "class": "pelnomocnictwo",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9997939273",
+          "nazwa": "Corvantis Sieci sp. z o.o.",
+          "nip": "9995584735",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Sławomir Niedźwiecki"
+          },
+          {
+            "imie_nazwisko": "Ewa Dudziewicz"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Aleksandra Wierzbicki",
+        "pesel": null
+      }
+    ]
+  },
+  "reference": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9997939273",
+          "nazwa": "Corvantis Sieci sp. z o.o.",
+          "nip": "9995584735",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Sławomir Niedźwiecki"
+          },
+          {
+            "imie_nazwisko": "Ewa Dudziewicz"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Aleksandra Wierzbicki",
+        "pesel": null
+      }
+    ]
+  },
+  "diffs": [],
+  "trace": {
+    "source": "pelnomocnictwo.pdf",
+    "class": "pelnomocnictwo",
+    "ocr_used": false,
+    "quotes": {
+      "mocodawca[0].data.imie_nazwisko": null,
+      "mocodawca[0].data.krs": "KRS 9997939273",
+      "mocodawca[0].data.nazwa": "Corvantis Sieci sp. z o.o.",
+      "mocodawca[0].data.nip": "NIP 9995584735",
+      "mocodawca[0].data.typ": "sp. z o.o.",
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": "Sławomir Niedźwiecki",
+      "mocodawca[0].podpisujacy[1].imie_nazwisko": "Ewa Dudziewicz",
+      "pelnomocnicy[0].imie_nazwisko": "adw. Aleksandra Wierzbicki",
+      "pelnomocnicy[0].pesel": null
+    },
+    "citation_ok": {
+      "mocodawca[0].data.krs": true,
+      "mocodawca[0].data.nazwa": true,
+      "mocodawca[0].data.nip": true,
+      "mocodawca[0].data.typ": true,
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": true,
+      "mocodawca[0].podpisujacy[1].imie_nazwisko": true,
+      "pelnomocnicy[0].imie_nazwisko": true
+    },
+    "nulled": [],
+    "warnings": [],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 3.51,
+    "read_seconds": 0.01
+  }
+}

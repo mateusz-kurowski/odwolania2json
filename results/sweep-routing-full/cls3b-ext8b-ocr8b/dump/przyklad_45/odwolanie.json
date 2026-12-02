@@ -1,0 +1,150 @@
+{
+  "source": "odwolanie.pdf",
+  "class": "odwolanie",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "OdwolanieKIO": {
+      "data": "2026-11-06",
+      "czynnosc_dzien": "2026-10-27",
+      "czynnosc_powod_id": 7,
+      "czynnosc_opis": "Zaniechanie odrzucenia oferty",
+      "miejscowosc": "Gdańsk"
+    },
+    "Odwolujacy": [
+      {
+        "krs": "9996254380",
+        "nazwa": "Baltorix Dostawy Medyczne sp. z o.o. sp.k.",
+        "nip": "9998701536",
+        "regon": "999352940",
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Aleksander Kubiak",
+          "nazwa": "Kancelaria Radców Prawnych Kubiak Jabłońska i Partnerzy",
+          "mail": "zamowienia@kjp-legal.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": "9997462015",
+        "nazwa": "Pomorskie Centrum Zaopatrzenia Szpitali S.A.",
+        "nip": "9990829364",
+        "regon": "999618427",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": "2026/BZP00999518",
+      "numer_postepowania": "PCZS/D/112/2026",
+      "numer_ted": "999065-2026",
+      "tytul": "Sukcesywna dostawa jednorazowych wyrobów medycznych do zabiegów endoskopowych w podziale na 6 pakietów"
+    }
+  },
+  "reference": {
+    "OdwolanieKIO": {
+      "data": "2026-11-06",
+      "czynnosc_dzien": "2026-10-27",
+      "czynnosc_powod_id": 7,
+      "czynnosc_opis": "Zaniechanie odrzucenia oferty",
+      "miejscowosc": "Gdańsk"
+    },
+    "Odwolujacy": [
+      {
+        "krs": "9996254380",
+        "nazwa": "Baltorix Dostawy Medyczne sp. z o.o. sp.k.",
+        "nip": "9998701536",
+        "regon": "999352940",
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Aleksander Kubiak",
+          "nazwa": "Kancelaria Radców Prawnych Kubiak Jabłońska i Partnerzy sp.p.",
+          "mail": "zamowienia@kjp-legal.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": "9997462015",
+        "nazwa": "Pomorskie Centrum Zaopatrzenia Szpitali S.A.",
+        "nip": "9990829364",
+        "regon": "999618427",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": "2026/BZP00999518",
+      "numer_postepowania": "PCZS/D/112/2026",
+      "numer_ted": "999065-2026",
+      "tytul": "Sukcesywna dostawa jednorazowych wyrobów medycznych do zabiegów endoskopowych w podziale na 6 pakietów"
+    }
+  },
+  "diffs": [
+    {
+      "field": "Odwolujacy[krs=9996254380].pelnomocnik.nazwa",
+      "predicted": "kancelaria radców prawnych kubiak jabłońska i partnerzy",
+      "expected": "kancelaria radców prawnych kubiak jabłońska i partnerzy sp.p.",
+      "status": "wrong"
+    }
+  ],
+  "trace": {
+    "source": "odwolanie.pdf",
+    "class": "odwolanie",
+    "ocr_used": false,
+    "quotes": {
+      "OdwolanieKIO.data": "Gdańsk, dnia 06.11.2026 r.",
+      "OdwolanieKIO.czynnosc_dzien": "Zamawiający w dniu 27 października 2026 roku przekazał wykonawcom informację o wyniku postępowania w Pakietach nr 1, 3, 4, 5 i 6 – zaskarżona czynność.",
+      "OdwolanieKIO.czynnosc_powod_id": "1) zaniechaniu odrzucenia oferty wykonawcy Endomedica Polska sp. z o.o. złożonej w Pakiecie nr 4, pomimo jej niezgodności z warunkami zamówienia",
+      "OdwolanieKIO.miejscowosc": "Gdańsk, dnia 06.11.2026 r.",
+      "Odwolujacy[0].krs": "KRS: 9996254380",
+      "Odwolujacy[0].nazwa": "Baltorix Dostawy Medyczne sp. z o.o. sp.k.",
+      "Odwolujacy[0].nip": "NIP: 9998701536",
+      "Odwolujacy[0].regon": "REGON: 999352940",
+      "Odwolujacy[0].przez-pelnomocnika": "reprezentowany przez: r. pr. Aleksander Kubiak, r. pr. Weronika Jabłońska",
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": "Aleksander Kubiak",
+      "Odwolujacy[0].pelnomocnik.nazwa": "adres do korespondencji: Kancelaria Radców Prawnych Kubiak Jabłońska i Partnerzy sp.p.",
+      "Odwolujacy[0].pelnomocnik.mail": "e-mail: zamowienia@kjp-legal.example",
+      "Zamawiajacy[0].krs": "KRS: 9997462015",
+      "Zamawiajacy[0].nazwa": "Pomorskie Centrum Zaopatrzenia Szpitali S.A.",
+      "Zamawiajacy[0].nip": "NIP: 9990829364",
+      "Zamawiajacy[0].regon": "REGON: 999618427",
+      "Zamawiajacy[0].prowadzacy_postepowanie": null,
+      "ZamowieniePubliczne.numer_bzp": "ogłoszenie o zamówieniu w Biuletynie Zamówień Publicznych nr 2026/BZP 00999518",
+      "ZamowieniePubliczne.numer_postepowania": "nr referencyjny: PCZS/D/112/2026",
+      "ZamowieniePubliczne.numer_ted": "ogłoszenie w Dzienniku Urzędowym Unii Europejskiej nr 2026/S 199-999065",
+      "ZamowieniePubliczne.tytul": "pn. \"Sukcesywna dostawa jednorazowych wyrobów medycznych do zabiegów endoskopowych w podziale na 6 pakietów\""
+    },
+    "citation_ok": {
+      "OdwolanieKIO.data": true,
+      "OdwolanieKIO.czynnosc_dzien": false,
+      "OdwolanieKIO.czynnosc_powod_id": true,
+      "OdwolanieKIO.miejscowosc": true,
+      "Odwolujacy[0].krs": true,
+      "Odwolujacy[0].nazwa": true,
+      "Odwolujacy[0].nip": true,
+      "Odwolujacy[0].regon": true,
+      "Odwolujacy[0].przez-pelnomocnika": true,
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": true,
+      "Odwolujacy[0].pelnomocnik.nazwa": true,
+      "Odwolujacy[0].pelnomocnik.mail": true,
+      "Zamawiajacy[0].krs": true,
+      "Zamawiajacy[0].nazwa": true,
+      "Zamawiajacy[0].nip": true,
+      "Zamawiajacy[0].regon": true,
+      "ZamowieniePubliczne.numer_bzp": true,
+      "ZamowieniePubliczne.numer_postepowania": true,
+      "ZamowieniePubliczne.numer_ted": true,
+      "ZamowieniePubliczne.tytul": true
+    },
+    "nulled": [],
+    "warnings": [
+      "Odwolujacy[0].nip: niepoprawna suma kontrolna",
+      "Odwolujacy[0].regon: niepoprawna suma kontrolna",
+      "Zamawiajacy[0].nip: niepoprawna suma kontrolna"
+    ],
+    "retries": 1,
+    "truncated": false,
+    "seconds": 18.13,
+    "read_seconds": 0.04
+  }
+}

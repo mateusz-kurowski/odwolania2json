@@ -1,0 +1,64 @@
+{
+  "source": "0006.pdf",
+  "class": "przelew",
+  "error": null,
+  "ocr_used": true,
+  "prediction": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-05-20",
+      "kwota": 34.0,
+      "na_rachunek": "61103015081403045696356736",
+      "numer_transakcji": "CEN7319670412925",
+      "tytul": "opłata skarbowa od pełnomocnictwa dla adwokata Sylwia Sikora i adwokata Karolina Kaczmarek w postępowaniu przed KIO w przetargu DZP.260.99.2026 CEN7319670412925",
+      "z_rachunku": "75217000080889261999999470"
+    }
+  },
+  "reference": {
+    "przelew_bankowy": {
+      "data_operacji": "2026-05-20",
+      "kwota": 34.0,
+      "na_rachunek": "61103015081403045696356736",
+      "numer_transakcji": "CEN7319670412925",
+      "tytul": "opłata skarbowa od pełnomocnictwa dla adwokat Sylwia Sikora i adwokat Karolina Kaczmarek w postępowaniu przed KIO w przetargu DZP.260.99.2026 CEN7319670412925",
+      "z_rachunku": "PL75217000080889261999999470"
+    }
+  },
+  "diffs": [
+    {
+      "field": "przelew_bankowy.tytul",
+      "predicted": "opłata skarbowa od pełnomocnictwa dla adwokata sylwia sikora i adwokata karolina kaczmarek w postępowaniu przed kio w przetargu dzp.260.99.2026 cen7319670412925",
+      "expected": "opłata skarbowa od pełnomocnictwa dla adwokat sylwia sikora i adwokat karolina kaczmarek w postępowaniu przed kio w przetargu dzp.260.99.2026 cen7319670412925",
+      "status": "wrong"
+    },
+    {
+      "field": "przelew_bankowy.z_rachunku",
+      "predicted": "75217000080889261999999470",
+      "expected": "pl75217000080889261999999470",
+      "status": "wrong"
+    }
+  ],
+  "trace": {
+    "source": "0006.pdf",
+    "class": "przelew",
+    "ocr_used": true,
+    "quotes": {
+      "przelew_bankowy.data_operacji": "Data transakcji 20.05.2026",
+      "przelew_bankowy.kwota": "Kwota 34,00 PLN",
+      "przelew_bankowy.na_rachunek": "Numer rachunku 61 1030 1508 1403 0456 9635 6736",
+      "przelew_bankowy.numer_transakcji": "Numer referencyjny transakcji CEN7319670412925",
+      "przelew_bankowy.tytul": "opłata skarbowa od pełnomocnictwa dla adwokata Sylwia Sikora i adwokat Karolina Kaczmarek w postępowaniu przed KIO w przetargu DZP.260.99.2026 CEN7319670412925",
+      "przelew_bankowy.z_rachunku": "Numer rachunku PL75 2170 0008 0889 2619 9999 9470"
+    },
+    "citation_ok": {
+      "przelew_bankowy.data_operacji": true,
+      "przelew_bankowy.kwota": true,
+      "przelew_bankowy.na_rachunek": true,
+      "przelew_bankowy.numer_transakcji": true,
+      "przelew_bankowy.tytul": true,
+      "przelew_bankowy.z_rachunku": true
+    },
+    "nulled": [],
+    "retries": 1,
+    "truncated": false
+  }
+}

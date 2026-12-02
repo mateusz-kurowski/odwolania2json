@@ -1,0 +1,95 @@
+{
+  "source": "pelnomocnictwo.pdf",
+  "class": "pelnomocnictwo",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9999405188",
+          "nazwa": "Belmoria Rozwiązania S.A.",
+          "nip": "9999284065",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Oliwia Kaczmarek"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Aleksandra Marciniak",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Jolanta Zajkowski",
+        "pesel": null
+      }
+    ]
+  },
+  "reference": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9999405188",
+          "nazwa": "Belmoria Rozwiązania S.A.",
+          "nip": "9999284065",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Oliwia Kaczmarek"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Aleksandra Marciniak",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Jolanta Zajkowski",
+        "pesel": null
+      }
+    ]
+  },
+  "diffs": [],
+  "trace": {
+    "source": "pelnomocnictwo.pdf",
+    "class": "pelnomocnictwo",
+    "ocr_used": false,
+    "quotes": {
+      "mocodawca[0].data.imie_nazwisko": null,
+      "mocodawca[0].data.krs": "KRS 9999405188",
+      "mocodawca[0].data.nazwa": "Belmoria Rozwiązania S.A.",
+      "mocodawca[0].data.nip": "NIP 9999284065",
+      "mocodawca[0].data.typ": "Belmoria Rozwiązania S.A.",
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": "Oliwia Kaczmarek",
+      "pelnomocnicy[0].imie_nazwisko": "r. pr. Aleksandra Marciniak",
+      "pelnomocnicy[0].pesel": null,
+      "pelnomocnicy[1].imie_nazwisko": "r. pr. Jolanta Zajkowski",
+      "pelnomocnicy[1].pesel": null
+    },
+    "citation_ok": {
+      "mocodawca[0].data.krs": true,
+      "mocodawca[0].data.nazwa": true,
+      "mocodawca[0].data.nip": true,
+      "mocodawca[0].data.typ": true,
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": true,
+      "pelnomocnicy[0].imie_nazwisko": true,
+      "pelnomocnicy[1].imie_nazwisko": true
+    },
+    "nulled": [],
+    "warnings": [],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 3.74,
+    "read_seconds": 0.01
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "source": "odwolanie.pdf",
+  "class": "odwolanie",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "OdwolanieKIO": {
+      "data": "2026-09-03",
+      "czynnosc_dzien": "2026-08-22",
+      "czynnosc_powod_id": 1,
+      "czynnosc_opis": "Decyzja o odrzuceniu oferty",
+      "miejscowosc": "Gdańsk"
+    },
+    "Odwolujacy": [
+      {
+        "krs": "9999669444",
+        "nazwa": "Hartica Serwis S.A.",
+        "nip": "9990678035",
+        "regon": "999114017",
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Bartosz Szymanski",
+          "nazwa": "Kancelaria Adwokacka i Partnerzy",
+          "mail": "biuro@kontakt.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": "9993122884",
+        "nazwa": "Eurosept Infrastruktura S.A.",
+        "nip": "9996097888",
+        "regon": "999725710",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": null,
+      "numer_postepowania": "ZP.431.2026",
+      "numer_ted": "999073-2026",
+      "tytul": "Dostawa materiałów eksploatacyjnych do urządzeń biurowych"
+    }
+  },
+  "reference": {
+    "OdwolanieKIO": {
+      "data": "2026-09-03",
+      "czynnosc_dzien": "2026-08-22",
+      "czynnosc_powod_id": 1,
+      "czynnosc_opis": "Decyzja o odrzuceniu oferty",
+      "miejscowosc": "Gdańsk"
+    },
+    "Odwolujacy": [
+      {
+        "krs": "9999669444",
+        "nazwa": "Hartica Serwis S.A.",
+        "nip": "9990678035",
+        "regon": "999114017",
+        "przez-pelnomocnika": 1,
+        "pelnomocnik": {
+          "imie_nazwisko": "Bartosz Szymanski",
+          "nazwa": "Kancelaria Adwokacka i Partnerzy",
+          "mail": "biuro@kontakt.example"
+        }
+      }
+    ],
+    "Zamawiajacy": [
+      {
+        "krs": "9993122884",
+        "nazwa": "Eurosept Infrastruktura S.A.",
+        "nip": "9996097888",
+        "regon": "999725710",
+        "prowadzacy_postepowanie": null
+      }
+    ],
+    "ZamowieniePubliczne": {
+      "numer_bzp": null,
+      "numer_postepowania": "ZP.431.2026",
+      "numer_ted": "999073-2026",
+      "tytul": "Dostawa materiałów eksploatacyjnych do urządzeń biurowych"
+    }
+  },
+  "diffs": [],
+  "trace": {
+    "source": "odwolanie.pdf",
+    "class": "odwolanie",
+    "ocr_used": false,
+    "quotes": {
+      "OdwolanieKIO.data": "Gdańsk, dnia 3 września 2026 roku",
+      "OdwolanieKIO.czynnosc_dzien": "Zamawiający w dniu 22 sierpnia 2026 roku poinformował o odrzuceniu oferty złożonej przez Odwołującego.",
+      "OdwolanieKIO.czynnosc_powod_id": "Zamawiający w dniu 22 sierpnia 2026 roku poinformował o odrzuceniu oferty",
+      "OdwolanieKIO.miejscowosc": "Gdańsk, dnia 3 września 2026 roku",
+      "Odwolujacy[0].krs": "KRS: 9999669444",
+      "Odwolujacy[0].nazwa": "Hartica Serwis S.A.",
+      "Odwolujacy[0].nip": "NIP: 9990678035",
+      "Odwolujacy[0].regon": "REGON: 999114017",
+      "Odwolujacy[0].przez-pelnomocnika": "reprezentowana przez: adw. Bartosz Szymanski, adw. Cezary Wierzbicki",
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": "Bartosz Szymanski, adw.",
+      "Odwolujacy[0].pelnomocnik.nazwa": "Kancelaria Adwokacka i Partnerzy",
+      "Odwolujacy[0].pelnomocnik.mail": "biuro@kontakt.example",
+      "Zamawiajacy[0].krs": "KRS: 9993122884",
+      "Zamawiajacy[0].nazwa": "Eurosept Infrastruktura S.A.",
+      "Zamawiajacy[0].nip": "NIP: 9996097888",
+      "Zamawiajacy[0].regon": "REGON: 999725710",
+      "Zamawiajacy[0].prowadzacy_postepowanie": null,
+      "ZamowieniePubliczne.numer_bzp": null,
+      "ZamowieniePubliczne.numer_postepowania": "nr referencyjny sprawy: ZP.431.2026",
+      "ZamowieniePubliczne.numer_ted": "numer ogłoszenia TED: 2026/S086-999073",
+      "ZamowieniePubliczne.tytul": "postępowania o udzielenie zamówienia w trybie negocjacji z ogłoszeniem pn. \"Dostawa materiałów eksploatacyjnych do urządzeń biurowych\""
+    },
+    "citation_ok": {
+      "OdwolanieKIO.data": true,
+      "OdwolanieKIO.czynnosc_dzien": true,
+      "OdwolanieKIO.czynnosc_powod_id": true,
+      "OdwolanieKIO.miejscowosc": true,
+      "Odwolujacy[0].krs": true,
+      "Odwolujacy[0].nazwa": true,
+      "Odwolujacy[0].nip": true,
+      "Odwolujacy[0].regon": true,
+      "Odwolujacy[0].przez-pelnomocnika": true,
+      "Odwolujacy[0].pelnomocnik.imie_nazwisko": true,
+      "Odwolujacy[0].pelnomocnik.nazwa": true,
+      "Odwolujacy[0].pelnomocnik.mail": true,
+      "Zamawiajacy[0].krs": true,
+      "Zamawiajacy[0].nazwa": true,
+      "Zamawiajacy[0].nip": true,
+      "Zamawiajacy[0].regon": true,
+      "ZamowieniePubliczne.numer_postepowania": true,
+      "ZamowieniePubliczne.numer_ted": true,
+      "ZamowieniePubliczne.tytul": true
+    },
+    "nulled": [],
+    "warnings": [],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 11.12,
+    "read_seconds": 0.04
+  }
+}

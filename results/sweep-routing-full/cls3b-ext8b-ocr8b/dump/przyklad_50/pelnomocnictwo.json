@@ -1,0 +1,134 @@
+{
+  "source": "pelnomocnictwo.pdf",
+  "class": "pelnomocnictwo",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9994245738",
+          "nazwa": "Norvia Ciepłownictwo sp. z o.o. sp.k.",
+          "nip": "9990838738",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Bartosz Urbański"
+          }
+        ]
+      },
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9995876775",
+          "nazwa": "Eltrona Instalacje Energetyczne sp. z o.o.",
+          "nip": "9998343705",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Tadeusz Kucharski"
+          },
+          {
+            "imie_nazwisko": "Paweł Olszewski"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Rafał Pawłowski",
+        "pesel": null
+      }
+    ]
+  },
+  "reference": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9994245738",
+          "nazwa": "Norvia Ciepłownictwo sp. z o.o. sp.k.",
+          "nip": "9990838738",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Bartosz Urbański"
+          }
+        ]
+      },
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9995876775",
+          "nazwa": "Eltrona Instalacje Energetyczne sp. z o.o.",
+          "nip": "9998343705",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Tadeusz Kucharski"
+          },
+          {
+            "imie_nazwisko": "Paweł Olszewski"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Rafał Pawłowski",
+        "pesel": null
+      }
+    ]
+  },
+  "diffs": [],
+  "trace": {
+    "source": "pelnomocnictwo.pdf",
+    "class": "pelnomocnictwo",
+    "ocr_used": false,
+    "quotes": {
+      "mocodawca[0].data.imie_nazwisko": null,
+      "mocodawca[0].data.krs": "KRS 9994245738",
+      "mocodawca[0].data.nazwa": "Norvia Ciepłownictwo sp. z o.o. sp.k.",
+      "mocodawca[0].data.nip": "NIP 9990838738",
+      "mocodawca[0].data.typ": "sp. z o.o. sp.k.",
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": "Bartosz Urbański",
+      "mocodawca[1].data.imie_nazwisko": null,
+      "mocodawca[1].data.krs": "KRS 9995876775",
+      "mocodawca[1].data.nazwa": "Eltrona Instalacje Energetyczne sp. z o.o.",
+      "mocodawca[1].data.nip": "NIP 9998343705",
+      "mocodawca[1].data.typ": "sp. z o.o.",
+      "mocodawca[1].podpisujacy[0].imie_nazwisko": "Tadeusz Kucharski",
+      "mocodawca[1].podpisujacy[1].imie_nazwisko": "Paweł Olszewski",
+      "pelnomocnicy[0].imie_nazwisko": "r. pr. Rafał Pawłowski",
+      "pelnomocnicy[0].pesel": null
+    },
+    "citation_ok": {
+      "mocodawca[0].data.krs": true,
+      "mocodawca[0].data.nazwa": true,
+      "mocodawca[0].data.nip": true,
+      "mocodawca[0].data.typ": true,
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": true,
+      "mocodawca[1].data.krs": true,
+      "mocodawca[1].data.nazwa": true,
+      "mocodawca[1].data.nip": true,
+      "mocodawca[1].data.typ": true,
+      "mocodawca[1].podpisujacy[0].imie_nazwisko": true,
+      "mocodawca[1].podpisujacy[1].imie_nazwisko": true,
+      "pelnomocnicy[0].imie_nazwisko": true
+    },
+    "nulled": [],
+    "warnings": [
+      "mocodawca[0].data.nip: niepoprawna suma kontrolna",
+      "mocodawca[1].data.nip: niepoprawna suma kontrolna"
+    ],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 4.79,
+    "read_seconds": 0.01
+  }
+}

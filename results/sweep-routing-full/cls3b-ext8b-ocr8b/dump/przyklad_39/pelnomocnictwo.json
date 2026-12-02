@@ -1,0 +1,103 @@
+{
+  "source": "pelnomocnictwo.pdf",
+  "class": "pelnomocnictwo",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9994387983",
+          "nazwa": "Xenonix Technologie S.A.",
+          "nip": "9995704079",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Weronika Sikorski"
+          },
+          {
+            "imie_nazwisko": "Grzegorz Borkowski"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Aleksandra Bartoszewicz",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Halina Różański",
+        "pesel": null
+      }
+    ]
+  },
+  "reference": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9994387983",
+          "nazwa": "Xenonix Technologie S.A.",
+          "nip": "9995704079",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Weronika Sikorski"
+          },
+          {
+            "imie_nazwisko": "Grzegorz Borkowski"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Aleksandra Bartoszewicz",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Halina Różański",
+        "pesel": null
+      }
+    ]
+  },
+  "diffs": [],
+  "trace": {
+    "source": "pelnomocnictwo.pdf",
+    "class": "pelnomocnictwo",
+    "ocr_used": false,
+    "quotes": {
+      "mocodawca[0].data.imie_nazwisko": null,
+      "mocodawca[0].data.krs": "wpisanej do rejestru przedsiębiorców Krajowego Rejestru Sądowego pod numerem KRS 9994387983",
+      "mocodawca[0].data.nazwa": "Działając w imieniu Xenonix Technologie S.A. (dalej: \"Wykonawca\")",
+      "mocodawca[0].data.nip": "posiadającej NIP 9995704079",
+      "mocodawca[0].data.typ": "w imieniu Xenonix Technologie S.A.",
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": "Za Xenonix Technologie S.A. Weronika Sikorski Prokurent",
+      "mocodawca[0].podpisujacy[1].imie_nazwisko": "Za Xenonix Technologie S.A. Grzegorz Borkowski Wiceprezes Zarządu",
+      "pelnomocnicy[0].imie_nazwisko": "adw. Aleksandra Bartoszewicz",
+      "pelnomocnicy[0].pesel": null,
+      "pelnomocnicy[1].imie_nazwisko": "adw. Halina Różański",
+      "pelnomocnicy[1].pesel": null
+    },
+    "citation_ok": {
+      "mocodawca[0].data.krs": true,
+      "mocodawca[0].data.nazwa": true,
+      "mocodawca[0].data.nip": true,
+      "mocodawca[0].data.typ": true,
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": true,
+      "mocodawca[0].podpisujacy[1].imie_nazwisko": true,
+      "pelnomocnicy[0].imie_nazwisko": true,
+      "pelnomocnicy[1].imie_nazwisko": true
+    },
+    "nulled": [],
+    "warnings": [],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 3.94,
+    "read_seconds": 0.01
+  }
+}

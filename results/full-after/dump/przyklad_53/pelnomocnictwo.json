@@ -1,0 +1,97 @@
+{
+  "source": "pelnomocnictwo.pdf",
+  "class": "pelnomocnictwo",
+  "error": null,
+  "ocr_used": false,
+  "prediction": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9996858325",
+          "nazwa": "Vellum Facility sp. z o.o. sp.k.",
+          "nip": "9999762610",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Norbert Kubiak"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Celina Ostrowska",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Barbara Piotrowska",
+        "pesel": null
+      }
+    ]
+  },
+  "reference": {
+    "mocodawca": [
+      {
+        "data": {
+          "imie_nazwisko": null,
+          "krs": "9996858325",
+          "nazwa": "Vellum Facility sp. z o.o. sp.k.",
+          "nip": "9999762610",
+          "typ": "osoba_prawna"
+        },
+        "podpisujacy": [
+          {
+            "imie_nazwisko": "Norbert Kubiak"
+          }
+        ]
+      }
+    ],
+    "pelnomocnicy": [
+      {
+        "imie_nazwisko": "Celina Ostrowska",
+        "pesel": null
+      },
+      {
+        "imie_nazwisko": "Barbara Piotrowska",
+        "pesel": null
+      }
+    ]
+  },
+  "diffs": [],
+  "trace": {
+    "source": "pelnomocnictwo.pdf",
+    "class": "pelnomocnictwo",
+    "ocr_used": false,
+    "quotes": {
+      "mocodawca[0].data.imie_nazwisko": null,
+      "mocodawca[0].data.krs": "KRS 9996858325",
+      "mocodawca[0].data.nazwa": "Vellum Facility sp. z o.o. sp.k.",
+      "mocodawca[0].data.nip": "NIP 9999762610",
+      "mocodawca[0].data.typ": "sp. z o.o. sp.k.",
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": "Norbert Kubiak",
+      "pelnomocnicy[0].imie_nazwisko": "r. pr. Celina Ostrowska",
+      "pelnomocnicy[0].pesel": null,
+      "pelnomocnicy[1].imie_nazwisko": "adw. Barbara Piotrowska",
+      "pelnomocnicy[1].pesel": null
+    },
+    "citation_ok": {
+      "mocodawca[0].data.krs": true,
+      "mocodawca[0].data.nazwa": true,
+      "mocodawca[0].data.nip": true,
+      "mocodawca[0].data.typ": true,
+      "mocodawca[0].podpisujacy[0].imie_nazwisko": true,
+      "pelnomocnicy[0].imie_nazwisko": true,
+      "pelnomocnicy[1].imie_nazwisko": true
+    },
+    "nulled": [],
+    "warnings": [
+      "mocodawca[0].data.nip: niepoprawna suma kontrolna"
+    ],
+    "retries": 0,
+    "truncated": false,
+    "seconds": 3.53,
+    "read_seconds": 0.01
+  }
+}
