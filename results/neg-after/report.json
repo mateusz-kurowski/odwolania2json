@@ -1,0 +1,44 @@
+{
+  "docs": 0,
+  "micro_f1": 0.0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "errors": 0,
+  "docs_lost_to_errors": 0,
+  "micro_f1_without_errors": 0.0,
+  "precision_without_errors": 0.0,
+  "recall_without_errors": 0.0,
+  "doc_exact_match": 0.0,
+  "classification_accuracy": 0.0,
+  "citation_ok_rate": 0.0,
+  "null_rate_on_ref_valued": 0.0,
+  "negatives_total": 12,
+  "negatives_accepted": 0,
+  "negatives_rejected_rate": 1.0,
+  "accepted_files": [],
+  "timing": {
+    "pdfs": 12,
+    "wall_seconds": 7.7,
+    "wall_seconds_per_doc": 0.64,
+    "doc_seconds_mean": 0.64,
+    "doc_seconds_max": 1.5,
+    "slowest": "negatywne/1648041143_1647951357decyzja-ministrasportu-pzn.pdf",
+    "projected_150_pdf_minutes": 1.6
+  },
+  "per_field": {},
+  "model": "mistralai/ministral-8b-2512",
+  "mode": "hybrid",
+  "usage": {
+    "calls": 12,
+    "prompt_tokens": 16294,
+    "completion_tokens": 122,
+    "total_tokens": 16416,
+    "by_model": {
+      "mistralai/ministral-3b-2512": {
+        "calls": 12,
+        "prompt_tokens": 16294,
+        "completion_tokens": 122
+      }
+    }
+  }
+}

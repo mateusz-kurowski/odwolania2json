@@ -1,5 +1,116 @@
 # Odwołania2JSON
 
+![Python 3.13](https://img.shields.io/badge/python-3.13-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/run-docker%20compose-2496ED?logo=docker&logoColor=white)
+![Models](https://img.shields.io/badge/models-open--weights%20Mistral-FA520F)
+![Tests](https://img.shields.io/badge/tests-290%20offline-brightgreen)
+
+**LLM pipeline that classifies Polish public-procurement appeal PDFs (KIO), incl. scans via vision OCR, and extracts schema-valid JSON with a source citation per field, open-weights Mistral only.**
+
+Built in 24 hours at **HackNation 2026** by team **DeepDive** for the challenge set by Poland's **Public Procurement Office (Urząd Zamówień Publicznych, UZP)**: turn appeal case files of the National Appeal Chamber (KIO) into structured data, without reading each case by hand.
+
+| Result (`hybrid` mode, Ministral 3B + 8B) | |
+|---|---|
+| Micro-F1, 180 PDFs with reference JSON (60 cases from the organiser) | **0.984**, classification accuracy 100% |
+| Micro-F1, 30 scanned PDFs (no text layer, vision OCR) | **0.922** |
+| Out-of-scope documents rejected with `{}` | **12/12** (10/12 before rejection rules) |
+| 150 PDFs, organiser's limit 45 min | **~3 min** for text PDFs, ~11 min worst case with scans only (8 workers) |
+
+Measurements: [`docs/benchmark.md`](docs/benchmark.md); raw reports: [`results/full-after/`](results/full-after/report.txt) (180 PDFs), [`results/scans-after/`](results/scans-after/report.txt) (scans), [`results/neg/`](results/neg/report.json) → [`results/neg-after/`](results/neg-after/report.json) (negatives before/after rejection rules). The rest of this README after the English part is the original Polish documentation written for the jury.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    PDF["PDF"] --> T{"text layer?"}
+    T -- yes --> TXT["text (pypdf)"]
+    T -- "no (scan)" --> OCR["vision OCR<br/>Ministral 8B<br/>page as image"]
+    OCR --> TXT
+    TXT --> CLS["classification<br/>Ministral 3B<br/>+ YAML hints / exclude_hints"]
+    CLS -- "out of scope" --> EMPTY["{} + log entry"]
+    CLS -- "class" --> EXT["extraction<br/>Ministral 8B, JSON schema from YAML<br/>value + verbatim quote per field"]
+    EXT --> CIT["citation verification<br/>fuzzy match to source text<br/>value must follow from quote"]
+    CIT --> VAL["UZP schema validation<br/>NIP / KRS / REGON / IBAN checksums,<br/>BZP / TED formats, dates, amounts"]
+    CIT -. "problems: 1 retry with feedback, then null" .-> EXT
+    VAL --> OUT["JSON per PDF"]
+    OUT --> API["FastAPI<br/>src/api"]
+    API --> UI["review & evaluation UI<br/>PDF with highlighted citations,<br/>per-field F1, schema editor"]
+    Y[("classes/*.yaml<br/>fields, rules, hints")] -.-> CLS
+    Y -.-> EXT
+    Y -.-> VAL
+```
+
+- Scans are OCR'd before classification, because the classifier needs text. The engine in `src/` knows no class names: fields, prompts, rules and validators per class live in `classes/*.yaml`, and a new document type is a new YAML file (example: `classes_examples/faktura.yaml`).
+- Models are called through any OpenAI-compatible endpoint (LiteLLM, vLLM, Ollama), so the whole thing runs on-prem without a GPU on the client machine. Model per task is set in `.env` (`CLASSIFY_MODEL`, `LLM_MODEL`, `VLM_MODEL`).
+- Batch CLI (`python -m src run`, `input/` → `output/`) and a web app (FastAPI + static UI, nginx in Docker, optional S3/MinIO storage).
+
+## Key design decisions
+
+**1. Model routing per task.** Classification is an easy task, extraction and OCR of scans are hard, so each stage gets its own model: Ministral 3B classifies, Ministral 8B extracts and reads scans. On the 30 scans this routing scored **F1 0.926 vs 0.915 for 8B everywhere**, with a mean of **5.5B** parameters across the models used (8B for all-8B). The 3B model everywhere dropped to 0.864, and 3B for OCR cost 0.02 F1, so the 8B stays on OCR. On the full 180-document set the routing kept F1 at 0.984 (8B everywhere: 0.983). Smaller models mean cheaper self-hosting, which matters for a public office that must be able to install the model locally.
+
+**2. Grounding every value in a citation.** The model returns each field as `{value, quote}`. Code (`src/citations.py`, `src/extract.py`) then checks that the quote occurs in the document text (normalised, fuzzy `partial_ratio` ≥ 85), that the value actually follows from that quote (e.g. the digits of a NIP are in the quote), and that IDs read from scans pass checksums. Any failure triggers one retry with the problems listed as feedback; what still fails becomes `null`. The policy is "don't guess": precision on the 180 documents is 0.987, and 99.4% of the returned values have a verified citation. The same quotes drive the highlights in the review UI, so a clerk can check each field against the PDF.
+
+**3. Rejection rules for out-of-scope documents.** Case files contain other documents (KIO rulings, TED notices), and the organiser requires `{}` for them. The LLM alone accepted 2 of 12 negatives: a TED notice as a bank transfer and a KIO decision as an appeal. Instead of code, each class got `exclude_hints` in YAML (phrases such as "orzeka:" or "See the notice on TED" that, at the start of a document, rule the class out) and a sentence on what the class is not. Result: **10/12 → 12/12 rejected**, with no F1 loss on the 180 positives (0.9837 vs 0.9832). The phrases were first checked offline against all 184 PDFs so that none appears at the start of a positive document.
+
+## Evaluation
+
+**Data.** The organiser's synthetic set: 60 cases × 3 documents (appeal, power of attorney, bank-transfer confirmation) = 180 PDFs with reference JSON, plus 4 out-of-scope PDFs in the cases. Separately: 30 scanned PDFs without a text layer and 12 negative documents. The hidden test set uses real cases.
+
+**Method** (`python -m src eval`, `src/evaluate.py`):
+- Prediction and reference are flattened into field paths. Array items (e.g. several appellants) are paired by their key fields first, then by order.
+- Values are normalised before comparison: whitespace, case folding, ISO dates, numbers.
+- Equal value = TP. Wrong value = FP + FN. Missing value where the reference has one = FN. Extra value = FP. The headline number is micro-F1 over all fields.
+- The report also covers per-field P/R/F1, document exact match, classification accuracy, the share of verified citations, rejected negatives, and timing with a projection for 150 PDFs.
+- `python -m src sweep <config>.yaml` runs the same evaluation over model and setting variants.
+
+**Per-class F1** (180 PDFs, `hybrid`, 36 fields; 20 fields at F1 1.000; per-field table in [`results/full-after/report.txt`](results/full-after/report.txt)):
+
+| Class | Fields | Precision | Recall | F1 |
+|---|---|---|---|---|
+| Appeal (`odwolanie`) | 22 | 0.986 | 0.985 | 0.986 |
+| Power of attorney (`pelnomocnictwo`) | 8 | 0.987 | 0.989 | 0.988 |
+| Bank transfer (`przelew`) | 6 | 0.991 | 0.953 | 0.972 |
+| **All** | 36 | 0.987 | 0.980 | **0.984** |
+
+Weakest fields: `mocodawca[].data.imie_nazwisko` 0.857 (only 4 occurrences), `Odwolujacy[].pelnomocnik.imie_nazwisko` 0.900, `przelew_bankowy.z_rachunku` 0.919 (all 9 errors are `null` instead of a value, none is a wrong value).
+
+**Model routing sweep** on the 30 scans ([`sweeps/routing.yaml`](sweeps/routing.yaml), results in [`results/sweep-routing/`](results/sweep-routing/summary.md), `hybrid`, 2 workers):
+
+| Variant | Classify | Extract | OCR | Mean params | F1 | P | R | Failed docs | Verified citations |
+|---|---|---|---|---|---|---|---|---|---|
+| all-8b | 8B | 8B | 8B | 8.0B | 0.915 | 0.945 | 0.887 | 1 | 99.6% |
+| all-3b | 3B | 3B | 3B | 3.0B | 0.864 | 0.908 | 0.825 | 0 | 92.0% |
+| **cls3b-ext8b-ocr8b** | 3B | 8B | 8B | 5.5B | **0.926** | 0.946 | 0.906 | 1 | 99.3% |
+| cls3b-ext8b-ocr3b | 3B | 8B | 3B | 5.5B | 0.906 | 0.920 | 0.893 | 0 | 99.3% |
+
+The selected variant on the full set ([`sweeps/routing-full.yaml`](sweeps/routing-full.yaml), [`results/sweep-routing-full/`](results/sweep-routing-full/summary.md)): F1 0.984 (P 0.990, R 0.978), 0 failed documents, 0/4 negatives accepted. Baseline with 8B everywhere: 0.983 ([`results/sweep-big-test/`](results/sweep-big-test/summary.md)). The headline 0.922 on scans comes from a separate run with 8 workers ([`results/scans-after/`](results/scans-after/report.txt)); the gap to 0.926 is run-to-run variance. The one failing scan (`potwierdzenia/0007`) is a page the vision model cannot read.
+
+## Quickstart
+
+Requires Python 3.13+ and [uv](https://docs.astral.sh/uv/), plus an API key for an OpenAI-compatible endpoint that serves the models named in `.env.example` (change `OPENAI_BASE_URL` and the model names for your own LiteLLM / vLLM / Ollama).
+
+```bash
+git clone https://github.com/mateusz-kurowski/odwolania2json && cd odwolania2json
+cp .env.example .env                          # then set OPENAI_API_KEY (and OPENAI_BASE_URL)
+cp -r data/szablon-aplikacja/input/* input/   # sample case: a scanned appeal + an out-of-scope PDF
+uv run python -m src run                      # input/ -> output/*.json, citations in trace/
+uv run --extra api python -m src gui          # UI at http://127.0.0.1:8080
+```
+
+Without a key you can still run the 290 offline tests (`uv run pytest -q`) and open the UI's "Załaduj dokument demo" (demo document), which needs no model call. Docker: `docker compose up --build` (UI at <http://localhost:8080>). `python -m src check` reports what is missing in the configuration.
+
+## Team
+
+Team DeepDive, HackNation 2026 (21–22.11.2026). Built by two people:
+
+- **Marek Połom** ([@marekpolom](https://github.com/marekpolom)): core engine (YAML class config, classifier, extraction with citations, validators, PDF text and VLM OCR, batch pipeline and CLI), the three document classes, F1 evaluation and the sweep runner, FastAPI API, first version of the UI and Docker, error analysis and fixes.
+- **Mateusz Kurowski** ([@mateusz-kurowski](https://github.com/mateusz-kurowski)): model routing per task, grounding values in citations, timing and per-document timeouts, negatives metric and `exclude_hints` rejection rules, web UI (PDF citation highlights, schema editor, evaluation views, WCAG), evaluation datasets in object storage, LiteLLM endpoint and Coolify deployment.
+
+---
+
+## Dokumentacja (PL)
+
 Urzędnik UZP dostaje sprawę odwoławczą KIO jako kilka PDF-ów o różnym układzie, czasem skanów, i ręcznie przepisuje z nich strony, sygnatury, zarzuty i kwoty. Odwołania2JSON rozpoznaje typ każdego dokumentu (odwołanie, pełnomocnictwo, potwierdzenie przelewu) i zapisuje jego dane jako JSON zgodny ze schematem UZP, z cytatem źródłowym dla każdego pola. Nowy typ dokumentu dodaje się samym plikiem YAML, bez zmian w kodzie.
 
 | Wynik (tryb `hybrid`, `ministral-3b` + `ministral-8b`) | |

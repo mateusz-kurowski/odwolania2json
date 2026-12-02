@@ -56,7 +56,7 @@ Pełny projekt: `docs/superpowers/specs/2026-11-21-odwolania2json-design.md`. **
 - Walking skeleton: jedna klasa (`przelew`, najprostsza) end-to-end z ewaluacją, potem `pelnomocnictwo`, na końcu `odwolanie` (najtrudniejsza). Potem własna czwarta klasa jako dowód „config only".
 - Każda zmiana promptu lub reguły: policzyć F1 na 60 przykładach przed i po. Liczba idzie na slajd.
 - Komendy: `make test`, `make lint`/`make format` (ruff), `make eval`; zależności przez uv. Przed zgłoszeniem: `make requirements`.
-- Małe commity. To jest submoduł: commity trafiają do `HackNation-2026-proj1`, a po zmianie trzeba też zaktualizować gitlink w repo głównym.
+- Małe commity. To jest submoduł: commity trafiają do `odwolania2json` (dawniej `HackNation-2026-proj1`), a po zmianie trzeba też zaktualizować gitlink w repo głównym.
 - Odpowiedzi zwięzłe, wniosek na początku.
 
 ## 7. Otwarte pytania do organizatora/mentorów

@@ -1,0 +1,338 @@
+{
+  "docs": 180,
+  "micro_f1": 0.9837037037037037,
+  "precision": 0.9871159563924677,
+  "recall": 0.9803149606299213,
+  "errors": 0,
+  "docs_lost_to_errors": 0,
+  "micro_f1_without_errors": 0.9837037037037037,
+  "precision_without_errors": 0.9871159563924677,
+  "recall_without_errors": 0.9803149606299213,
+  "doc_exact_match": 0.8166666666666667,
+  "classification_accuracy": 1.0,
+  "citation_ok_rate": 0.9943820224719101,
+  "null_rate_on_ref_valued": 0.00984251968503937,
+  "negatives_total": 4,
+  "negatives_accepted": 0,
+  "negatives_rejected_rate": 1.0,
+  "accepted_files": [],
+  "timing": {
+    "pdfs": 184,
+    "wall_seconds": 233.7,
+    "wall_seconds_per_doc": 1.27,
+    "doc_seconds_mean": 9.47,
+    "doc_seconds_max": 40.3,
+    "slowest": "przyklad_53/odwolanie.pdf",
+    "projected_150_pdf_minutes": 3.2
+  },
+  "per_field": {
+    "OdwolanieKIO.czynnosc_dzien": {
+      "tp": 59,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.9833333333333333,
+      "recall": 0.9833333333333333,
+      "f1": 0.9833333333333333
+    },
+    "OdwolanieKIO.czynnosc_opis": {
+      "tp": 58,
+      "fp": 2,
+      "fn": 2,
+      "precision": 0.9666666666666667,
+      "recall": 0.9666666666666667,
+      "f1": 0.9666666666666667
+    },
+    "OdwolanieKIO.czynnosc_powod_id": {
+      "tp": 58,
+      "fp": 2,
+      "fn": 2,
+      "precision": 0.9666666666666667,
+      "recall": 0.9666666666666667,
+      "f1": 0.9666666666666667
+    },
+    "OdwolanieKIO.data": {
+      "tp": 45,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9574468085106383,
+      "recall": 1.0,
+      "f1": 0.9782608695652174
+    },
+    "OdwolanieKIO.miejscowosc": {
+      "tp": 45,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9574468085106383,
+      "recall": 1.0,
+      "f1": 0.9782608695652174
+    },
+    "Odwolujacy[].krs": {
+      "tp": 56,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Odwolujacy[].nazwa": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Odwolujacy[].nip": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Odwolujacy[].pelnomocnik.imie_nazwisko": {
+      "tp": 54,
+      "fp": 6,
+      "fn": 6,
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1": 0.9
+    },
+    "Odwolujacy[].pelnomocnik.mail": {
+      "tp": 55,
+      "fp": 1,
+      "fn": 5,
+      "precision": 0.9821428571428571,
+      "recall": 0.9166666666666666,
+      "f1": 0.9482758620689654
+    },
+    "Odwolujacy[].pelnomocnik.nazwa": {
+      "tp": 59,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.9833333333333333,
+      "recall": 0.9833333333333333,
+      "f1": 0.9833333333333333
+    },
+    "Odwolujacy[].przez-pelnomocnika": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Odwolujacy[].regon": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Zamawiajacy[].krs": {
+      "tp": 58,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Zamawiajacy[].nazwa": {
+      "tp": 63,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Zamawiajacy[].nip": {
+      "tp": 63,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Zamawiajacy[].prowadzacy_postepowanie": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Zamawiajacy[].regon": {
+      "tp": 63,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ZamowieniePubliczne.numer_bzp": {
+      "tp": 48,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ZamowieniePubliczne.numer_postepowania": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ZamowieniePubliczne.numer_ted": {
+      "tp": 46,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9787234042553191,
+      "f1": 0.989247311827957
+    },
+    "ZamowieniePubliczne.tytul": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "mocodawca[].data.imie_nazwisko": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571
+    },
+    "mocodawca[].data.krs": {
+      "tp": 62,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "mocodawca[].data.nazwa": {
+      "tp": 63,
+      "fp": 4,
+      "fn": 3,
+      "precision": 0.9402985074626866,
+      "recall": 0.9545454545454546,
+      "f1": 0.9473684210526316
+    },
+    "mocodawca[].data.nip": {
+      "tp": 66,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "mocodawca[].data.typ": {
+      "tp": 66,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9850746268656716,
+      "recall": 1.0,
+      "f1": 0.9924812030075187
+    },
+    "mocodawca[].podpisujacy[].imie_nazwisko": {
+      "tp": 95,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "pelnomocnicy[].imie_nazwisko": {
+      "tp": 97,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.9897959183673469,
+      "recall": 0.9897959183673469,
+      "f1": 0.9897959183673469
+    },
+    "pelnomocnicy[].pesel": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "przelew_bankowy.data_operacji": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "przelew_bankowy.kwota": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "przelew_bankowy.na_rachunek": {
+      "tp": 55,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1": 0.9565217391304348
+    },
+    "przelew_bankowy.numer_transakcji": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "przelew_bankowy.tytul": {
+      "tp": 57,
+      "fp": 3,
+      "fn": 3,
+      "precision": 0.95,
+      "recall": 0.95,
+      "f1": 0.9500000000000001
+    },
+    "przelew_bankowy.z_rachunku": {
+      "tp": 51,
+      "fp": 0,
+      "fn": 9,
+      "precision": 1.0,
+      "recall": 0.85,
+      "f1": 0.9189189189189189
+    }
+  },
+  "model": "mistralai/ministral-8b-2512",
+  "mode": "hybrid",
+  "usage": {
+    "calls": 388,
+    "prompt_tokens": 1020521,
+    "completion_tokens": 138179,
+    "total_tokens": 1158700,
+    "by_model": {
+      "mistralai/ministral-3b-2512": {
+        "calls": 184,
+        "prompt_tokens": 177575,
+        "completion_tokens": 2025
+      },
+      "mistralai/ministral-8b-2512": {
+        "calls": 204,
+        "prompt_tokens": 842946,
+        "completion_tokens": 136154
+      }
+    }
+  }
+}

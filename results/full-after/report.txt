@@ -1,0 +1,51 @@
+model: mistralai/ministral-8b-2512, tryb: hybrid
+pole                                             TP    FP    FN      P      R     F1
+OdwolanieKIO.czynnosc_dzien                      59     1     1  0.983  0.983  0.983
+OdwolanieKIO.czynnosc_opis                       58     2     2  0.967  0.967  0.967
+OdwolanieKIO.czynnosc_powod_id                   58     2     2  0.967  0.967  0.967
+OdwolanieKIO.data                                45     2     0  0.957  1.000  0.978
+OdwolanieKIO.miejscowosc                         45     2     0  0.957  1.000  0.978
+Odwolujacy[].krs                                 56     0     0  1.000  1.000  1.000
+Odwolujacy[].nazwa                               60     0     0  1.000  1.000  1.000
+Odwolujacy[].nip                                 60     0     0  1.000  1.000  1.000
+Odwolujacy[].pelnomocnik.imie_nazwisko           54     6     6  0.900  0.900  0.900
+Odwolujacy[].pelnomocnik.mail                    55     1     5  0.982  0.917  0.948
+Odwolujacy[].pelnomocnik.nazwa                   59     1     1  0.983  0.983  0.983
+Odwolujacy[].przez-pelnomocnika                  60     0     0  1.000  1.000  1.000
+Odwolujacy[].regon                               60     0     0  1.000  1.000  1.000
+Zamawiajacy[].krs                                58     0     0  1.000  1.000  1.000
+Zamawiajacy[].nazwa                              63     0     0  1.000  1.000  1.000
+Zamawiajacy[].nip                                63     0     0  1.000  1.000  1.000
+Zamawiajacy[].prowadzacy_postepowanie             6     0     0  1.000  1.000  1.000
+Zamawiajacy[].regon                              63     0     0  1.000  1.000  1.000
+ZamowieniePubliczne.numer_bzp                    48     0     0  1.000  1.000  1.000
+ZamowieniePubliczne.numer_postepowania           60     0     0  1.000  1.000  1.000
+ZamowieniePubliczne.numer_ted                    46     0     1  1.000  0.979  0.989
+ZamowieniePubliczne.tytul                        60     0     0  1.000  1.000  1.000
+mocodawca[].data.imie_nazwisko                    3     0     1  1.000  0.750  0.857
+mocodawca[].data.krs                             62     0     0  1.000  1.000  1.000
+mocodawca[].data.nazwa                           63     4     3  0.940  0.955  0.947
+mocodawca[].data.nip                             66     0     0  1.000  1.000  1.000
+mocodawca[].data.typ                             66     1     0  0.985  1.000  0.992
+mocodawca[].podpisujacy[].imie_nazwisko          95     0     0  1.000  1.000  1.000
+pelnomocnicy[].imie_nazwisko                     97     1     1  0.990  0.990  0.990
+pelnomocnicy[].pesel                              1     0     0  1.000  1.000  1.000
+przelew_bankowy.data_operacji                    60     0     0  1.000  1.000  1.000
+przelew_bankowy.kwota                            60     0     0  1.000  1.000  1.000
+przelew_bankowy.na_rachunek                      55     0     5  1.000  0.917  0.957
+przelew_bankowy.numer_transakcji                 60     0     0  1.000  1.000  1.000
+przelew_bankowy.tytul                            57     3     3  0.950  0.950  0.950
+przelew_bankowy.z_rachunku                       51     0     9  1.000  0.850  0.919
+
+dokumenty (z referencją):        180
+F1 (micro):                      0.9837
+precision / recall:              0.9871 / 0.9803
+PDF z błędem (awaria):           0 (referencji utraconych: 0)
+F1 bez dokumentów z błędem:      0.9837 (P 0.9871 / R 0.9803)
+exact match na dokument:         0.8167
+poprawna klasyfikacja:           1.0000
+poprawne cytaty:                 0.9944
+null przy polach z referencją:   0.0098
+negatywy odrzucone ({}):         4/4
+czas:                            233.7 s, 1.27 s/PDF, max 40.3 s (przyklad_53/odwolanie.pdf); prognoza 150 PDF: 3.2 min
+tokeny: {'calls': 388, 'prompt_tokens': 1020521, 'completion_tokens': 138179, 'total_tokens': 1158700, 'by_model': {'mistralai/ministral-3b-2512': {'calls': 184, 'prompt_tokens': 177575, 'completion_tokens': 2025}, 'mistralai/ministral-8b-2512': {'calls': 204, 'prompt_tokens': 842946, 'completion_tokens': 136154}}}

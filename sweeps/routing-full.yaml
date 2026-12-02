@@ -1,0 +1,12 @@
+# Najlepszy routing ze sweeps/routing.yaml (skany) na pełnym zbiorze: make sweep CONFIG=sweeps/routing-full.yaml
+# Punkt odniesienia all-8b na pełnym zbiorze: results/sweep-big-test/ministral-8b (F1 0.9832).
+out_dir: results/sweep-routing-full
+data: data/dane
+workers: 2
+mode: hybrid
+
+variants:
+  - name: cls3b-ext8b-ocr8b
+    model: mistralai/ministral-8b-2512
+    classify_model: mistralai/ministral-3b-2512
+    vlm_model: mistralai/ministral-8b-2512
