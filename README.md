@@ -102,11 +102,10 @@ Without a key you can still run the 290 offline tests (`uv run pytest -q`) and o
 
 ## Team
 
-Team DeepDive, HackNation 2026 (21–22.11.2026). Contributions from the git history:
+Team DeepDive, HackNation 2026 (21–22.11.2026). Built by two people:
 
 - **Marek Połom** ([@marekpolom](https://github.com/marekpolom)): core engine (YAML class config, classifier, extraction with citations, validators, PDF text and VLM OCR, batch pipeline and CLI), the three document classes, F1 evaluation and the sweep runner, FastAPI API, first version of the UI and Docker, error analysis and fixes.
 - **Mateusz Kurowski** ([@mateusz-kurowski](https://github.com/mateusz-kurowski)): model routing per task, grounding values in citations, timing and per-document timeouts, negatives metric and `exclude_hints` rejection rules, web UI (PDF citation highlights, schema editor, evaluation views, WCAG), evaluation datasets in object storage, LiteLLM endpoint and Coolify deployment.
-- **Natalia**: code review (PR #6, benchmark and fixes).
 
 ---
 

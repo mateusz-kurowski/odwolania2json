@@ -23,3 +23,7 @@ storage/
 !results/scans-after/
 !results/neg/
 !results/neg-after/
+# wyniki w repo: tylko raporty i podsumowania, bez zrzutów per dokument i logów HTTP
+results/*/dump/
+results/*/*/dump/
+results/*/log.txt
